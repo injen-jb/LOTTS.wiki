@@ -4,9 +4,9 @@ This document is an initiative to engage a conversation between libraries editor
 
 The purpose of this conversation is to collectively reason about a *Common Representation of Time Series Operations*.
 
-*Document status:* in progress
+*Document status:* first draft, in progress
 
-*Project name:* LOTTS, for *Lord Of The Time Series* (One specification to rule them all :sunglasses: !) 
+*Project name:* LOTTS, for *Lord Of The Time Series* (One framework specification to rule them all :sunglasses: !) 
 
 **Table of Content**
 
