@@ -25,7 +25,7 @@ Project name: LOTTS, for *Lord Of The Time Series* (One framework specification 
 
 Time Series is an important field in data science which have recently known tremendous progress thanks to the availability amazing open source libraries, implementing new algorithms, new ideas, new tools and new models.
 
-This is a very dynamic field.
+This is a fast moving, dynamic field.
 
 ### Participants
 
