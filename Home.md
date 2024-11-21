@@ -4,6 +4,17 @@ This project is an initiative to engage a conversation between libraries editors
 
 The purpose of this conversation is to collectively reason about a *Common Representation of Time Series Operations*.
 
+The end goal of this endeavour is to devise a common set of guidelines for Time Series Libraries and Frameworks:
+
+- How these libraries should be structured, behave, and present themselves to developers,
+- Move towards a more unified landscape of existing Frameworks, making them more accessible and interoperable,
+- Provide some strong guidance for new entrants in this field, giving them a conceptual skeleton inspired from the best existing Frameworks,
+- Ease the life of end-users : forecasters, solution architects, MLOPs, hobbyists.
+
+This is a **lofty goal**, but as idealists we believe it is feasible.
+
+This efforts comes from the admiration we developers have for the Time Series Libraries contributors (see below) and from some frustration and difficulties we encounter on a daily basis.
+
 ***
 
 Project name: LOTTS, for *Lord Of The Time Series* (One framework specification to rule them all :sunglasses: !) 
