@@ -1,6 +1,6 @@
-# Toward a Common Representation of Time Series Operations
+# Toward a Common Representation of Time Series Operations.
 
-This document is an initiative to engage a conversation between libraries editors in the Time Series open-source field and a set of professional end-users (developers, data scientists, data engineers, ...).
+This document is an initiative to engage a conversation between libraries editors in the Time Series open-source field and a set of professional developers, data scientists, data engineers, ...
 
 The purpose of this conversation is to collectively reason about a *Common Representation of Time Series Operations*.
 
