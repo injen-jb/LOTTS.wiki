@@ -427,7 +427,7 @@ Engage with editors and make it happen !
 
 Contributors to this initiative come from various background, culture, language, and experience.
 
-### Alexandre Warembourg
+### Alexandre Warembourg -> He is in !
 
 Lorem ipsum dolor sit amet...
 
@@ -443,7 +443,7 @@ Lorem ipsum dolor sit amet...
 - Main point of interest :
 - Company :
 
-### Marco Cerlani
+### Marco Cerlani -> Ask him
 
 Lorem ipsum dolor sit amet...
 
@@ -451,7 +451,7 @@ Lorem ipsum dolor sit amet...
 - Main point of interest :
 - Company :
 
-### Jack Rodenberg
+### Jack Rodenberg -> Ask him
 
 Lorem ipsum dolor sit amet...
 
