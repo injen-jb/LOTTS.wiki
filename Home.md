@@ -27,7 +27,7 @@ This is a very dynamic field.
 
 We would like to engage with the editors of the Time Series open-source libraries community. This include well established institutions, startups, academics and individuals.
 
-At this stage we shared this document with a small group of editors, which we call among us the *&laquo; Big Boys &raquo;*, because they have a strong impact and influence in the field.
+At this stage <del>we shared</del> this document with a small group of editors, which we call among us the *&laquo; Big Boys &raquo;*, because they have a strong impact and influence in the field.
 
 This selection is not based on any other criteria, but rather on the observation of the current state of the field.
 
@@ -114,7 +114,7 @@ Most of what we are going to talk about here is about *forecasting*, but is natu
 
 ## An inspiring success story
 
-It undebatable that `scikit-learn` is one of the most popular and influential Python libraries in data science.
+It is undebatable that `scikit-learn` is one of the most popular and influential Python libraries in data science.
 
 Its success and influence goes far beyond its intrinsic functional qualities.
 
