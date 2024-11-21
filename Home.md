@@ -6,7 +6,7 @@ The purpose of this conversation is to collectively reason about a *Common Repre
 
 *Document status:* in progress
 
-*Project name:* LOTTS, Lord Of The Time Series", one specification to rule them all :sunglasses: ! 
+*Project name:* LOTTS, for *Lord Of The Time Series* (One specification to rule them all :sunglasses: !) 
 
 **Table of Content**
 
