@@ -74,6 +74,7 @@ Not directly Time Series libraries, but obviously contributing to the Time Serie
 - [.probabl: / scikit-learn](https://tsfresh.readthedocs.io/en/latest/) : Yann Lechelle, Gael Varoquaux, Guillaume Lemaitre
 - [DMLC XGBoost](https://tsfresh.readthedocs.io/en/latest/) : Tianqi Chen, Hyunsu Cho
 - [Microsoft LightGBM](https://tsfresh.readthedocs.io/en/latest/)
+- [Stanford ML Group Ngboost](https://github.com/stanfordmlgroup/ngboost)
 
 <span style="color:red">=> **AT THIS STAGE NO ONE HAS BEEN CONTACTED YET !**</span>
 
