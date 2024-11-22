@@ -1,5 +1,3 @@
-# Toward a Common Representation of Time Series Operations
-
 This project is an initiative to foster a collaborative dialogue between the editors of open-source Time Series libraries and a diverse group of professionals, including developers, data scientists, data engineers, and forecasters.
 
 The goal of this conversation is to collectively define a *Common Representation of Time Series Operations*, establishing a unified approach for how Time Series data and operations should be handled across the field.
