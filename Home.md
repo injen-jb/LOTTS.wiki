@@ -188,97 +188,6 @@ By promoting collaboration among library developers and practitioners, we aim to
 
 In the next sections, we will outline some of the issues we face daily.
 
-### 1. Packaging Strategies
-
-Time Series libraries often packs many models in order to provide a wide range of capabilities.
-
-While it is apparently desirable from the end-user point of view, it's not really the case, as it comes with some significant drawbacks.
-
-#### Pain points
-
-- Very large libraries, which occupy a lot of space in Python environments or Docker images,
-
-- Large and slow imports, slowing down the end-user experience,
-
-- Unnecessary dependencies, which may not be needed by the end-user for a given problem.
-
-#### Example
-
-The user only wants to use model `SARIMAX` from library `superTS`, but `superTS` also implements Deep Learning models dependent on `PyTorch`, leading to large unnecessary dependencies installs, bloating/polluting `.venv`.
-
-This is particularly problematic for Docker images.
-
-#### Recommendation
-
-We favor lightweight, specialized, libraries.
-
-##### &raquo; Break down large monolithic libraries
-
-Large libraries should be available as a collection of small libraries
-
-``` cmd
-pip install superTS.SARIMAX
-pip install superTS.CNN
-pip install superTS.RNN
-```
-
-> This approach, already used by `nixlaverse` with the breakdown of models into more manageable libraries (`statsforecast`, `mlforecast`, `HierarchicalForecast` and `nixtlats`) is a good practice.
-
-##### &raquo; Provide additional models as optional dependencies
-
-``` yaml
-[tool.poetry.dependencies]
-superTS.model.CNN = {version = "^0.1.0", optional = true}
-superTS.model.RNN = {version = "^0.1.0", optional = true}
-```
-
-We understand that this approach is more difficult to implement, support, document and maintain, but it would provide a far better and flexible experience to the end-user.
-
-### 2. API design fragmentation
-
-Todo
-
-All forecast models  across libraries should have the same API, ideally inherited from a common base class, interface or MixIn.
-
-**Model() initailization, with serializable constructor parameters**
-
-``` python
-model_params = {
-    'order': (1, 1, 1),
-    'seasonal_order': (1, 1, 1, 12),
-    'trend': 'c',
-    'd': 1,
-    'm': 12
-}
-model = Model(**model_params)
-```
-
-**fit() and predict() methods**
-
-Todo => elaborate all this
-
-### 3. Data representation fragmentation
-
-Todo
-
-This is a very important topic and very hard.
-
-Should cover all the flavors of data structures used in Time Series. In particular :
-
-- univariate,
-- multivariate,
-- hierarchical,
-- hierarchical univariate,
-- hierarchical multivariate,
-- panel,
-- panel univariate,
-- panel multivariate
-
-
-
-### Coding style diversity
-
-Todo
 
 ## Common Representation of Time Series Operations
 
@@ -356,127 +265,6 @@ It's an opportunity to share best practices, identify common pain points, and co
 
 - **Sustainability:** The governing body (Level 4) is essential for long-term success, ensuring that standards evolve with the field while avoiding fragmentation.
 
-
-
-## Propositions
-
-Todo
-
-### Packaging
-
-Todo
-
-### Naming conventions
-
-Todo
-
-### Library design
-
-Todo
-
-Use namespaces with a common and logical structure
-
-``` python
-library.forecasting.model.SARIMAX
-library.forecasting.model.CNN
-library.classification.model.XX
-library.detection.model.XX
-library.segmentation.model.XX
-``` 
-
-`library`.`domain`.`model`.`Class`
-
-#### Structure and Namespaces
-
-Todo
-
-#### Optional Dependencies
-
-Todo
-
-#### Monoliths
-
-Todo
-
-### API design convention
-
-Todo
-
-#### Coding style
-
-Todo
-
-#### Models
-
-Todo
-
-#### Parameters
-
-Parameters structure, naming and representation, clear defaults, etc
-
-Use type hints, do not use `**kwargs` or complex object in models constructors or in methods parameters.
-
-Share  common and consistent semantics for parameters names.
-
-Examples:
-
-- the prediction horizon should always and everywhere be called `h`, not `horizon` or `prediction_horizon`, etc...
-- avoid acronyms like `p` for `period`, `s` for `seasonal_order`, use clear consistent and self-explanatory parameter names.
-
-### Hyper-parameters optimization
-
-ConfigSpace structure and representation, hyper-parameter basic presets, etc
-
-Todo
-
-### AutoML, Auto Models
-
-Todo
-
-### Data representation
-
-Todo
-
-### Logging
-
-Todo
-
-Prevent backends to pollute the logs (PyTorch, PyTorch Lightning, Stan, etc) and the console, this a common pain point.
-
-### Metadata
-
-Add metadata to models as JSON files, sharing a common schema, accessible through the API.
-
-``` python
-pprint(model.metadata())
-pprint(model.parameters.metadata())
-pprint(model.hyper_parameters.metadata())
-```
-
-This avoids navigating to the documentation all the time to get this info.
-
-### Operations
-
-Dockerization
-
-- split libraries in smaller ones for lightweight docker images
-- add example of docker files into the library, providing insights for bases images (alpine, ubuntu, etc)
-- provide prebuilt images
-
-### Documentation
-
-Adopt a common structure for the documentation.
-
-This is almost the case thought...
-
-#### Docstrings
-
-Format your docstrings properly and systematically, ideally choosing a shared style (Google docstrings, Numpy docstrings, etc).
-
-#### Downloads
-
-Systematically provide a downloadable version of the library documentation as a zipped archive of markdown files. We use them to feed LLM + RAG assisted local knowledge bases !
-
 ## Roadmap
 
 Find a benevolent dictator who will shape this conversation.
@@ -500,10 +288,10 @@ Share examples from existing frameworks to illustrate what works well and where 
 
 Host regular discussions, collect feedback, and refine the guidelines.
 Leverage open-source principles to ensure the initiative remains collaborative and inclusive.
-Showcase Use Cases
+
+### Showcase Use Cases
 
 Demonstrate the value of a unified approach with real-world examples or prototypes that integrate existing libraries based on the common guidelines.
-
 
 ## Contributors
 
@@ -513,7 +301,7 @@ Contributors to this initiative come from various background, culture, language,
 
 ### Alexandre Warembourg -> He is in
 
-Lorem ipsum dolor sit amet...
+Who am I ? : Lorem ipsum dolor sit amet...
 
 - Years in the field :
 - Main point of interest :
@@ -521,7 +309,7 @@ Lorem ipsum dolor sit amet...
 
 ### Julien Borrel
 
-Lorem ipsum dolor sit amet...
+Who am I ? : Lorem ipsum dolor sit amet...
 
 - Years in the field :
 - Main point of interest :
@@ -529,7 +317,7 @@ Lorem ipsum dolor sit amet...
 
 ### Marco Cerlani -> Ask him
 
-Lorem ipsum dolor sit amet...
+Who am I ? : Lorem ipsum dolor sit amet...
 
 - Years in the field :
 - Main point of interest :
@@ -537,7 +325,47 @@ Lorem ipsum dolor sit amet...
 
 ### Jack Rodenberg -> Ask him
 
-Lorem ipsum dolor sit amet...
+Who am I ? : Lorem ipsum dolor sit amet...
+
+- Years in the field :
+- Main point of interest :
+- Company :
+
+### Matt Dancho  -> Ask him
+
+Who am I ? : Lorem ipsum dolor sit amet...
+
+- Years in the field :
+- Main point of interest :
+- Company :
+
+### Nicolas Vandeput -> Ask him
+
+Who am I ? : Lorem ipsum dolor sit amet...
+
+- Years in the field :
+- Main point of interest :
+- Company :
+
+###  Philip Stubbs -> Ask him
+
+Who am I ? : Lorem ipsum dolor sit amet...
+
+- Years in the field :
+- Main point of interest :
+- Company :
+
+###  Jakub Figura -> Ask him
+
+Who am I ? : Lorem ipsum dolor sit amet...
+
+- Years in the field :
+- Main point of interest :
+- Company :
+
+###  Jan Rathfelder -> Ask him
+
+Who am I ? : Lorem ipsum dolor sit amet...
 
 - Years in the field :
 - Main point of interest :
