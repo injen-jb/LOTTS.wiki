@@ -299,30 +299,73 @@ Demonstrate the value of a unified approach with real-world examples or prototyp
 
 Contributors to this initiative come from various background, culture, language, and experience.
 
-| Name     | Organization  | Link      |  Contacted|  Status |
-|:----------|:-------------:|:---------:|:---------:|--------:|
-| Adam Garson | TDengine | https://  | no | pending |
-| Alexandre Warembourg | ? | https://  | yes | in |
-| Gael Varoquaux | ? | https://  | no | pending |
-| Guillaume Lemaitre | ? | https://  | no | pending |
-| Jack Rodenberg | ? | https://  | no | pending |
-| Jakub Figura | ? | https://  | no | pending |
-| Jan Rathfelder | ? | https://  | no | pending |
-| Jeffrey Tackes | ? | https://  | no | pending |
-| Julien Borrel | injen.io | https://injen.io  | yes | in|
-| Kishan Manani | ? | https://  | no | pending |
-| Konrad Banachewicz | ? | https://  | no | pending |
-| Manu Joseph | ? | https://  | no | pending |
-| Marco Cerlani | ? | https://  | no | pending |
-| Mark Tenenholtz | ? | https://  | no | pending |
-| Matt Dancho | ? | https://  | no | pending |
-| Michael Freedman | TimescaleDB | https://  | no | pending |
-| Moiz Qureshi | ? | https://  | no | pending |
-| Nicolas Vandeput | ? | https://  | no | pending |
-| Paul Dix | InfluxDB | https://  | no | pending |
-| Philip Stubbs| ? | https://  | no | pending |
-| Santiago Valdarrama | ? | https://  | no | pending |
-| Sławek Smyl | ? | https://  | no | pending |
-| Soledad Galli | ? | https://  | no | pending |
-| Stefan Brenner | ? | https://  | no | pending |
-| Yann Lechelle | ? | https://  | no | pending |
+| Name      | Position      | Organization  | Link      |  Contacted |  Status |
+|:----------|:-------------:|:-------------:|:---------:|:--------:|--------:|
+| Adam Garson|  | Tdengine | [](https://)  | no | pending |
+| Aleksander Molak|  |  | [](https://)  | no | pending |
+| Alexander März|  |  | [](https://)  | no | pending |
+| Alexandre Warembourg|  |  | [](https://)  | yes | participating |
+| Benedikt Heidrich|  | Mercedes Benz | [](https://)  | no | pending |
+| Benjamin Dubreu|  |  | [](https://)  | no | pending |
+| Bertrand Fabre|  |  | [](https://)  | no | pending |
+| Bohdan Pavlyshenko|  |  | [](https://)  | no | pending |
+| Boris Oreshkin|  |  | [](https://)  | no | pending |
+| Brett Kennedy|  |  | [](https://)  | no | pending |
+| Brice Fotzo|  |  | [](https://)  | no | pending |
+| Campbell Brown|  |  | [](https://)  | no | pending |
+| Diego J. Pedregal|  |  | [](https://)  | no | pending |
+| Eric Riddoch|  |  | [](https://)  | no | pending |
+| Felipe Angelim|  |  | [](https://)  | no | pending |
+| Gabriela de Queiroz|  |  | [](https://)  | no | pending |
+| Gael Varoquaux|  | INRIA - scikit-learn | [](https://)  | no | pending |
+| Geoffrey Négiar|  |  | [](https://)  | no | pending |
+| Guillaume Lemaitre|  |  | [](https://)  | no | pending |
+| Guillaume Saupin|  | Verteego | [](https://)  | no | pending |
+| Hadi Kutabi|  |  | [](https://)  | no | pending |
+| Ivan Svetunkov|  |  | [](https://)  | no | pending |
+| Jack Rodenberg|  |  | [](https://)  | no | pending |
+| Jakub Figura|  |  | [](https://)  | no | pending |
+| Jan Rathfelder|  |  | [](https://)  | no | pending |
+| Jeff Tao| CEO | TDengine | [](https://)  | no | pending |
+| Jeffrey Tackes|  |  | [](https://)  | no | pending |
+| Juan Camilo Orduz|  |  | [](https://)  | no | pending |
+| Julien Borrel| CEO | injen.io | [injen.io](https://injen.io)  | yes | participating |
+| Karim Khatib|  |  | [](https://)  | no | pending |
+| Kishan Manani|  |  | [](https://)  | no | pending |
+| Kishan Manani|  |  | [](https://)  | no | pending |
+| Konrad Banachewicz|  |  | [](https://)  | no | pending |
+| Leonidas Tsaprounis| Senior Data Scientist | Haleon | [](https://)  | no | pending |
+| Lucas Bertola|  | Agicap | [](https://)  | no | pending |
+| Manu Joseph|  |  | [](https://)  | no | pending |
+| Marco Cerlani|  |  | [](https://)  | no | pending |
+| Marco Gorelli|  | Narwhals | [](https://)  | no | pending |
+| Marco Peixeiro|  |  | [](https://)  | no | pending |
+| Mark Tenenholtz|  |  | [](https://)  | no | pending |
+| Matt Dancho|  |  | [](https://)  | no | pending |
+| Ményssa Cherifa-Luron|  |  | [](https://)  | no | pending |
+| Michael Freedman|  | TimescaleDB | [](https://)  | no | pending |
+| Miguel Palencia-Olivar|  |  | [](https://)  | no | pending |
+| Moiz Qureshi|  |  | [](https://)  | no | pending |
+| Nicolas Vandeput|  |  | [](https://)  | no | pending |
+| Niels Bantilan|  |  | [](https://)  | no | pending |
+| Olivier Grisel|  | :probabl. | [](https://)  | no | pending |
+| Paul Dix|  | InfluxDB | [](https://)  | no | pending |
+| Peter Cotton| Founder | Microprediction | [](https://)  | no | pending |
+| Philip Stubbs|  |  | [](https://)  | no | pending |
+| Quentin Gallea|  |  | [](https://)  | no | pending |
+| Ritchie Vink|  | Polars | [](https://)  | no | pending |
+| Sankalp Gilda|  |  | [](https://)  | no | pending |
+| Santiago Valdarrama|  |  | [](https://)  | no | pending |
+| Santiago Viquez|  | NannyML | [](https://)  | no | pending |
+| Sean Law|  |  | [](https://)  | no | pending |
+| Selma Souihel|  | INRIA | [](https://)  | no | pending |
+| Simon Müller|  | Data Zoo GmbH | [](https://)  | no | pending |
+| Sławek Smyl|  |  | [](https://)  | no | pending |
+| Soledad Galli|  |  | [](https://)  | no | pending |
+| Stefan Brenner|  |  | [](https://)  | no | pending |
+| Syed Afroz|  |  | [](https://)  | no | pending |
+| Thomas P|  | Agicap | [](https://)  | no | pending |
+| Tyler Blume|  |  | [](https://)  | no | pending |
+| Wojtek Kuberski|  | NannyML | [](https://)  | no | pending |
+| Yann Allioux|  | EDF | [](https://)  | no | pending |
+| Yann Lechelle| CEO | :probabl. | [](https://)  | no | pending |
