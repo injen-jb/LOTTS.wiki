@@ -56,11 +56,14 @@ In no order of preference :
 - [sktime](https://www.sktime.net/) : Franz Király
 - [statsmodels](https://www.statsmodels.org/) : Josef Perktold
 - [Skforecast](https://skforecast.org/) : Joaquín Amat Rodrigo, Javier Escobar Ortiz
+- [Functime](https://docs.functime.ai/) : Chris Lo
+- [Linkedin Greykite](https://github.com/linkedin/greykite) : Albert Chen
 - [Facebook Research Kats](https://facebookresearch.github.io/Kats/) : Xiaodong Jiang
 - [Uber Orbit-ML](https://github.com/uber/orbit) : Edwin Ng, Zhishi Wang, Huigang Chen, Steve Yang, Slawek Smyl
 - [Amazon GluonTS](https://ts.gluon.ai/stable/)
 - [TSAI](https://github.com/timeseriesAI/tsai) : Ignacio Oguiza
 - [Salesforce Merlion](https://github.com/salesforce/Merlion) : Aadyot Bhatnagar
+- [Microsoft FLAML](https://github.com/microsoft/FLAML) : Chi Wang
 - [Facebook prophet](https://facebook.github.io/prophet/) : Sean J. Taylor, Ben Letham, Cuong Duong
 - [AutoGluon](https://auto.gluon.ai/)
 - [PyOd](https://pyod.readthedocs.io/) : Dr. Yue Zhao
