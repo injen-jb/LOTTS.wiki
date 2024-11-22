@@ -313,7 +313,7 @@ It's an opportunity to share best practices, identify common pain points, and co
 
 #### Level 0: Loose Guidelines and Best Practices
 
-- Develop a set of recommendations and best practices for designing time series libraries and frameworks.
+- Develop a loose set of recommendations and best practices for designing time series libraries and frameworks.
 - These guidelines should serve as a foundation for more formalized structures in later levels, providing initial direction without enforcing strict constraints.
 
 #### Level 1: Common Interface and Data Standards
