@@ -299,75 +299,30 @@ Demonstrate the value of a unified approach with real-world examples or prototyp
 
 Contributors to this initiative come from various background, culture, language, and experience.
 
-### Alexandre Warembourg -> He is in
-
-Who am I ? : Lorem ipsum dolor sit amet...
-
-- Years in the field :
-- Main point of interest :
-- Company :
-
-### Julien Borrel
-
-Who am I ? : Lorem ipsum dolor sit amet...
-
-- Years in the field :
-- Main point of interest :
-- Company :
-
-### Marco Cerlani -> Ask him
-
-Who am I ? : Lorem ipsum dolor sit amet...
-
-- Years in the field :
-- Main point of interest :
-- Company :
-
-### Jack Rodenberg -> Ask him
-
-Who am I ? : Lorem ipsum dolor sit amet...
-
-- Years in the field :
-- Main point of interest :
-- Company :
-
-### Matt Dancho  -> Ask him
-
-Who am I ? : Lorem ipsum dolor sit amet...
-
-- Years in the field :
-- Main point of interest :
-- Company :
-
-### Nicolas Vandeput -> Ask him
-
-Who am I ? : Lorem ipsum dolor sit amet...
-
-- Years in the field :
-- Main point of interest :
-- Company :
-
-###  Philip Stubbs -> Ask him
-
-Who am I ? : Lorem ipsum dolor sit amet...
-
-- Years in the field :
-- Main point of interest :
-- Company :
-
-###  Jakub Figura -> Ask him
-
-Who am I ? : Lorem ipsum dolor sit amet...
-
-- Years in the field :
-- Main point of interest :
-- Company :
-
-###  Jan Rathfelder -> Ask him
-
-Who am I ? : Lorem ipsum dolor sit amet...
-
-- Years in the field :
-- Main point of interest :
-- Company :
-
+|: Name     | Organization  | Link      |  Contacted|  Status :|
+|:----------|:-------------:|:---------:|:---------:|--------:|
+| Adam Garson - TDengine| ? | https://  | notcontacted | noreturn |
+| Alexandre Warembourg| ? | https://  | notcontacted | noreturn |
+| Gael Varoquaux| ? | https://  | notcontacted | noreturn |
+| Guillaume Lemaitre| ? | https://  | notcontacted | noreturn |
+| Jack Rodenberg| ? | https://  | notcontacted | noreturn |
+| Jakub Figura| ? | https://  | notcontacted | noreturn |
+| Jan Rathfelder| ? | https://  | notcontacted | noreturn |
+| Jeffrey Tackes| ? | https://  | notcontacted | noreturn |
+| Julien Borrel| ? | https://  | notcontacted | noreturn |
+| Kishan Manani| ? | https://  | notcontacted | noreturn |
+| Konrad Banachewicz| ? | https://  | notcontacted | noreturn |
+| Manu Joseph| ? | https://  | notcontacted | noreturn |
+| Marco Cerlani| ? | https://  | notcontacted | noreturn |
+| Mark Tenenholtz| ? | https://  | notcontacted | noreturn |
+| Matt Dancho| ? | https://  | notcontacted | noreturn |
+| Michael Freedman - Timescale| ? | https://  | notcontacted | noreturn |
+| Moiz Qureshi| ? | https://  | notcontacted | noreturn |
+| Nicolas Vandeput| ? | https://  | notcontacted | noreturn |
+| Paul Dix - Influx| ? | https://  | notcontacted | noreturn |
+| Philip Stubbs| ? | https://  | notcontacted | noreturn |
+| Santiago Valdarrama| ? | https://  | notcontacted | noreturn |
+| Sławek Smyl| ? | https://  | notcontacted | noreturn |
+| Soledad Galli| ? | https://  | notcontacted | noreturn |
+| Stefan Brenner| ? | https://  | notcontacted | noreturn |
+| Yann Lechelle| ? | https://  | notcontacted | noreturn |
