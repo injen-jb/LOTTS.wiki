@@ -297,7 +297,9 @@ Demonstrate the value of a unified approach with real-world examples or prototyp
 
 <span style="color:red">=> **AT THIS STAGE CONTRIBUTORS ARE HYPOTHETICAL !**</span>
 
-Contributors to this initiative come from various background, culture, language, and experience.
+> YOU FOUND YOUR NAME HERE AND WANT IT REMOVED !
+Contact me @ think@injen.io and I'll remove you from the list immediately.
+
 
 | Name      | Position      | Organization  | Link      |  Contacted |  Status |
 |:----------|:-------------:|:-------------:|:---------:|:--------:|--------:|
@@ -369,3 +371,6 @@ Contributors to this initiative come from various background, culture, language,
 | Wojtek Kuberski|  | NannyML | [](https://)  | no | pending |
 | Yann Allioux|  | EDF | [](https://)  | no | pending |
 | Yann Lechelle| CEO | :probabl. | [](https://)  | no | pending |
+
+> YOU FOUND YOUR NAME HERE AND WANT IT REMOVED !
+Contact me @ think@injen.io and I'll remove you from the list immediately.
