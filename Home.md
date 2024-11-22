@@ -60,7 +60,7 @@ In no order of preference :
 - [Linkedin Greykite](https://github.com/linkedin/greykite) : Albert Chen
 - [Facebook Research Kats](https://facebookresearch.github.io/Kats/) : Xiaodong Jiang
 - [Uber Orbit-ML](https://github.com/uber/orbit) : Edwin Ng, Zhishi Wang, Huigang Chen, Steve Yang, Slawek Smyl
-- [Amazon GluonTS](https://ts.gluon.ai/stable/)
+- [Amazon GluonTS](https://ts.gluon.ai/stable/) : Boris Oreshkin
 - [TSAI](https://github.com/timeseriesAI/tsai) : Ignacio Oguiza
 - [Salesforce Merlion](https://github.com/salesforce/Merlion) : Aadyot Bhatnagar
 - [Microsoft FLAML](https://github.com/microsoft/FLAML) : Chi Wang
@@ -299,30 +299,30 @@ Demonstrate the value of a unified approach with real-world examples or prototyp
 
 Contributors to this initiative come from various background, culture, language, and experience.
 
-|: Name     | Organization  | Link      |  Contacted|  Status :|
+| Name     | Organization  | Link      |  Contacted|  Status |
 |:----------|:-------------:|:---------:|:---------:|--------:|
-| Adam Garson - TDengine| ? | https://  | notcontacted | noreturn |
-| Alexandre Warembourg| ? | https://  | notcontacted | noreturn |
-| Gael Varoquaux| ? | https://  | notcontacted | noreturn |
-| Guillaume Lemaitre| ? | https://  | notcontacted | noreturn |
-| Jack Rodenberg| ? | https://  | notcontacted | noreturn |
-| Jakub Figura| ? | https://  | notcontacted | noreturn |
-| Jan Rathfelder| ? | https://  | notcontacted | noreturn |
-| Jeffrey Tackes| ? | https://  | notcontacted | noreturn |
-| Julien Borrel| ? | https://  | notcontacted | noreturn |
-| Kishan Manani| ? | https://  | notcontacted | noreturn |
-| Konrad Banachewicz| ? | https://  | notcontacted | noreturn |
-| Manu Joseph| ? | https://  | notcontacted | noreturn |
-| Marco Cerlani| ? | https://  | notcontacted | noreturn |
-| Mark Tenenholtz| ? | https://  | notcontacted | noreturn |
-| Matt Dancho| ? | https://  | notcontacted | noreturn |
-| Michael Freedman - Timescale| ? | https://  | notcontacted | noreturn |
-| Moiz Qureshi| ? | https://  | notcontacted | noreturn |
-| Nicolas Vandeput| ? | https://  | notcontacted | noreturn |
-| Paul Dix - Influx| ? | https://  | notcontacted | noreturn |
-| Philip Stubbs| ? | https://  | notcontacted | noreturn |
-| Santiago Valdarrama| ? | https://  | notcontacted | noreturn |
-| Sławek Smyl| ? | https://  | notcontacted | noreturn |
-| Soledad Galli| ? | https://  | notcontacted | noreturn |
-| Stefan Brenner| ? | https://  | notcontacted | noreturn |
-| Yann Lechelle| ? | https://  | notcontacted | noreturn |
+| Adam Garson | TDengine | https://  | no | pending |
+| Alexandre Warembourg | ? | https://  | yes | in |
+| Gael Varoquaux | ? | https://  | no | pending |
+| Guillaume Lemaitre | ? | https://  | no | pending |
+| Jack Rodenberg | ? | https://  | no | pending |
+| Jakub Figura | ? | https://  | no | pending |
+| Jan Rathfelder | ? | https://  | no | pending |
+| Jeffrey Tackes | ? | https://  | no | pending |
+| Julien Borrel | injen.io | https://injen.io  | yes | in|
+| Kishan Manani | ? | https://  | no | pending |
+| Konrad Banachewicz | ? | https://  | no | pending |
+| Manu Joseph | ? | https://  | no | pending |
+| Marco Cerlani | ? | https://  | no | pending |
+| Mark Tenenholtz | ? | https://  | no | pending |
+| Matt Dancho | ? | https://  | no | pending |
+| Michael Freedman | TimescaleDB | https://  | no | pending |
+| Moiz Qureshi | ? | https://  | no | pending |
+| Nicolas Vandeput | ? | https://  | no | pending |
+| Paul Dix | InfluxDB | https://  | no | pending |
+| Philip Stubbs| ? | https://  | no | pending |
+| Santiago Valdarrama | ? | https://  | no | pending |
+| Sławek Smyl | ? | https://  | no | pending |
+| Soledad Galli | ? | https://  | no | pending |
+| Stefan Brenner | ? | https://  | no | pending |
+| Yann Lechelle | ? | https://  | no | pending |
