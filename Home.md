@@ -80,7 +80,7 @@ We respect and value both approaches, recognizing that each brings unique perspe
 
 #### Note about grudges, personal feuds and entrenched opinions
 
-We aim to create a rational, civil, and respectful environment for discussion. This conversation may involve exchanges between editors who, as competitors, may have differing perspectives or personal histories.
+We aim to create a rational, civil, and respectful environment for discussion. This conversation may involve exchanges between editors who, as competitors and rivals, may have differing perspectives or personal histories.
 
 > We sincerely hope (yes, our idealism is showing!) that these dynamics will not obstruct the productive and collaborative nature of this dialogue.
 
