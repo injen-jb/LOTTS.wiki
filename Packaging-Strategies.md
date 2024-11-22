@@ -78,11 +78,5 @@ Most often practitioners
 
 
 
-
-***
-Discussions about this topic : [here](https://github.com/injen-jb/LOTTS/discussions/2)
-
-
-
 ***
 Discussions about this topic : [here](https://github.com/injen-jb/LOTTS/discussions/2)
