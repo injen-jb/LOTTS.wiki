@@ -69,7 +69,7 @@ In no order of preference :
 - [PyOd](https://pyod.readthedocs.io/) : Dr. Yue Zhao
 - other should be considered
 
-Not directly Time Series libraries, but obviously contributing to the Time Series field in a way or another:
+Not directly Time Series libraries, but very often present in the practitioners tool belt:
 
 - [.probabl: / scikit-learn](https://tsfresh.readthedocs.io/en/latest/) : Yann Lechelle, Gael Varoquaux, Guillaume Lemaitre
 - [DMLC XGBoost](https://tsfresh.readthedocs.io/en/latest/) : Tianqi Chen, Hyunsu Cho
