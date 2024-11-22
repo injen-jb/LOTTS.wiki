@@ -1,4 +1,4 @@
-# Libraries content and scope
+## Libraries content and scope
 
 Time Series libraries often packs many models in order to provide a wide range of capabilities.
 
