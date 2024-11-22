@@ -44,6 +44,38 @@ superTS.model.RNN = {version = "^0.1.0", optional = true}
 
 We understand that this approach is more difficult to implement, support, document and maintain, but it would provide a far better and flexible experience to the end-user.
 
+## Wrapping external libraries
+
+Some libraries implement original models, other wrap external libraries. Most do both.
+
+Libraries authors often feel the need to package external libraries in their own library to provide a larger toolkit and a common interface to the end-user.
+
+> This tendency is in itself signaling the fragmentation of the field, as there would no need to do so if a set conventions were defined and followed by all libraries.
+
+#### Pain points
+
+While we recognize the potential value of wrapping external libraries, it also comes with some drawbacks.
+
+- Very large libraries, which occupy a lot of space in Python environments or Docker images.
+
+- Lack of clarity regarding the origin of the model origin. While usually stated in the documentation, this is not always the case.
+
+- Dependencies conflicts. A user may already have an installation of `pmdarima 2.0.4` in its project environment but also wants to use a library X that embeds `pmdarima 2.0.3`, leading to potential dependencies conflicts.
+
+We feel wrapping external libraries is not the way to go.
+
+#### Recommendation
+
+- **Avoid wrapping external libraries** : We favor lightweight libraries that provide original models and/or original implementations.
+- **If you do need to wrap external libraries, do it in separate libraries or as optional dependencies.**
+
+### 5. Data preprocessing, postprocessing, visualization
+
+Large libraries sometimes provide additional tools for data preprocessing, postprocessing, and visualization.
+
+Most often practitioners
+
+
 
 
 
