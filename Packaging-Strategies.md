@@ -69,9 +69,9 @@ We feel wrapping external libraries is not the way to go.
 - **Avoid wrapping external libraries** : We favor lightweight libraries that provide original models and/or original implementations.
 - **If you do need to wrap external libraries, do it in separate libraries or as optional dependencies.**
 
-### 5. Data preprocessing, postprocessing, visualization
+## Data pre-processing, post-processing, visualization
 
-Large libraries sometimes provide additional tools for data preprocessing, postprocessing, and visualization.
+Large libraries sometimes provide additional tools for data pre-processing, post-processing, and visualization.
 
 Most often practitioners
 
