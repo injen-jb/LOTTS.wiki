@@ -329,7 +329,7 @@ Contributors to this initiative come from various background, culture, language,
 | Jeff Tao| CEO | TDengine | [](https://)  | no | pending |
 | Jeffrey Tackes|  |  | [](https://)  | no | pending |
 | Juan Camilo Orduz|  |  | [](https://)  | no | pending |
-| Julien Borrel| CEO | injen.io | [injen.io](https://injen.io)  | yes | participating |
+| Julien Borrel| CEO | injen.io | <a href='https://injen.io' target='_blank'>injen.io</a>  | yes | participating |
 | Karim Khatib|  |  | [](https://)  | no | pending |
 | Kishan Manani|  |  | [](https://)  | no | pending |
 | Kishan Manani|  |  | [](https://)  | no | pending |
