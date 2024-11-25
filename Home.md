@@ -435,7 +435,7 @@ Demonstrate the value of a unified approach with real-world examples or prototyp
 | Wojtek Kuberski | Co-Founder & CTO | NannyML | [link](https://https://www.linkedin.com/in/wojtek-kuberski/) | no | pending |
 | Yann Allioux | AI - Project Lead | EDF R&D | [link](https://https://www.linkedin.com/in/yannallioux/) | no | pending |
 | Yann Lechelle | CEO | :probabl. | [link](https://https://www.linkedin.com/in/ylechelle/)  | yes | interested |
-| Ying Fry | Business Manager | International Institute of Forecasters | [link](https://https://www.linkedin.com/in/ying-fry-a34738/) | no | pending |
+| Ying Fry | Business Manager | International Institute of Forecasters | [link](https://https://www.linkedin.com/in/ying-fry-a34738/) | yes | pending |
 
 
 > 🔥 IF YOU FIND YOURSELF HERE AND WANT YOU REMOVED : Contact me @ think@injen.io and I'll remove you from the list immediately.
