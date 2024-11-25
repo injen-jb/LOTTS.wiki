@@ -12,7 +12,7 @@ This includes:
 - How these libraries could be better structured, behave, and interface with developers,
 - Moving toward a more unified landscape of existing frameworks, making them more accessible and interoperable,
 - Providing clear guidance for newcomers to the field, offering them a conceptual foundation inspired by the best practices of existing solutions,
-- Simplifying the experience for end-users, including forecasters, solution architects, MLOps engineers, and hobbyists.
+- Simplifying the experience for end-users, including developers, solution architects, MLOps engineers, and forecasters.
 
 This initiative stems from the deep admiration we, as developers, have for the contributors of Time Series libraries (see below), as well as the frustration and challenges we face daily in this fragmented landscape.
 
