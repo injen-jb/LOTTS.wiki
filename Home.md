@@ -66,9 +66,9 @@ In no order of preference :
 - [Salesforce Merlion](https://github.com/salesforce/Merlion) : Aadyot Bhatnagar
 - [Microsoft FLAML](https://github.com/microsoft/FLAML) : Chi Wang
 - [Facebook prophet](https://facebook.github.io/prophet/) : Sean J. Taylor, Ben Letham, Cuong Duong
-- [AutoGluon](https://auto.gluon.ai/)
+- [AutoGluon](https://auto.gluon.ai/) : Nick Erickson, Oleksandr Shchur
 - [PyOd](https://pyod.readthedocs.io/) : Dr. Yue Zhao
-- other should be considered
+- other should be considered *(note : this selection is too much focused on forecasting*)
 
 Not directly Time Series libraries, but very often present in the practitioners tool belt:
 
