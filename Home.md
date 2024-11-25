@@ -223,7 +223,7 @@ Encourage library editors to adopt shared data models, APIs, and operational con
 #### Guiding New Developments
 
 For new entrants in the time series domain, a shared framework or guidelines would provide a clear path to designing efficient, user-friendly tools.
-This helps avoid re-inventing the wheel and focuses innovation on advancing the field rather than solving the same basic problems repeatedly.
+This helps avoid re-inventing the wheel and focuses innovation on advancing the field rather than solving the same basic problems repeatedly. Ex : predefined `cookiecutter` templates to start new libraries or frameworks.
 
 #### Enhancing Accessibility
 
@@ -234,7 +234,6 @@ Libraries could present a consistent interface, lowering the learning curve for 
 
 By bringing together editors, developers, and end-users, the initiative fosters a collaborative spirit.
 It's an opportunity to share best practices, identify common pain points, and collectively chart the future of time series tools.
-
 
 ### Desired Final State and Steps to Achieve It
 
