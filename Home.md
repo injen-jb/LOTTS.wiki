@@ -320,7 +320,7 @@ Demonstrate the value of a unified approach with real-world examples or prototyp
 | Gabriela de Queiroz|  |  | [](https://)  | no | pending |
 | Gael Varoquaux| Researcher - Founder | INRIA - :probabl. - scikit-learn | [https://www.linkedin.com/in/gael-varoquaux-a8391411/](https://www.linkedin.com/in/gael-varoquaux-a8391411/)  | no | pending |
 | Geoffrey Négiar|  |  | [](https://)  | no | pending |
-| Guillaume Lemaitre| Open-source engineer | :probabl. | [https://www.linkedin.com/in/guillaume-lemaitre-b9404939/](https://www.linkedin.com/in/guillaume-lemaitre-b9404939/)  | no | pending |
+| <nobr>Guillaume Lemaitre</nobr> | Open-source engineer | :probabl. | [https://www.linkedin.com/in/guillaume-lemaitre-b9404939/](https://www.linkedin.com/in/guillaume-lemaitre-b9404939/)  | no | pending |
 | Guillaume Saupin | Executive Partner & CTO | Verteego | [https://www.linkedin.com/in/guillaume-saupin-5802aa31/](https://www.linkedin.com/in/guillaume-saupin-5802aa31/)  | no | pending |
 | Hadi Kutabi|  |  | [](https://)  | no | pending |
 | Ivan Svetunkov|  |  | [](https://)  | no | pending |
