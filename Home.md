@@ -231,7 +231,11 @@ Todo
 
 ### Current state
 
+Todo
+
 Fragmentation of APIs, data, models, parameters, etc
+
+Develop, elaborate, detail issues
 
 ### Goals
 
