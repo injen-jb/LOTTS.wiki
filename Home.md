@@ -149,6 +149,7 @@ Theses fundamental tasks are often coordinated with pre and/or post operations:
 - Feature engineering (generation, selection),
 - Conformalization, hierarchical reconciliation,
 - Model selection, ensembling,
+- Model explainability,
 - Model observation and monitoring,
 - Data visualization,
 - and more...
