@@ -82,18 +82,17 @@ Not directly Time Series libraries, but very often present in the practitioners 
 
 For a complete approach people from the Foundational Models should also be invited to join the conversation. However not directly facing the end-user, the models they provide and their new ideas should be brought to the table:
 
-*in no particular order*
+*In no particular order*
 
 - [Salesforce Moirai](https://www.salesforce.com/blog/moirai/), 
 - [AWS Chronos](https://www.amazon.science/code-and-datasets/chronos-learning-the-language-of-time-series), 
-- [Microsoft, Nixla TimeGPT-1](https://docs.nixtla.io/), 
+- [Microsoft, Nixtla TimeGPT-1](https://docs.nixtla.io/), 
 - [Google Research TimesFM](https://github.com/google-research/timesfm), 
 - [IBM TinyTimeMixer](https://www.ibm.com/blog/time-series-forecasting/), 
 - [TimeLlama](https://github.com/chenhan97/TimeLlama), 
-- [Moment](https://moment-timeseries-foundation-model.github.io/);
-- and, obviously, [huggingface](https://huggingface.co/docs/transformers/model_doc/time_series_transformer)
-
-*Contribs : complete this list !*
+- [Moment](https://moment-timeseries-foundation-model.github.io/),
+- and, obviously, [Hugging Face](https://huggingface.co/docs/transformers/model_doc/time_series_transformer) as model registry.
+- *Contribs : complete this list !*
 
 <span style="color:red">=> **AT THIS STAGE NO ONE HAS BEEN CONTACTED YET !**</span>
 
