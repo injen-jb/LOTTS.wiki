@@ -138,7 +138,17 @@ Time Series Operations are diverse and cover a wide range of domains. This inclu
 - Clustering,
 - and other...
 
-Most of what we are going to talk about here is about *forecasting*, but is naturally applicable to other domains.
+Theses fundamental tasks are often coordinated with pre and/or post operations:
+
+- Exploratory data analysis,
+- Feature engineering (generation, selection),
+- Conformalization, hierarchical reconciliation,
+- Model selection, ensembling,
+- Model observation and monitoring,
+- Data visualization,
+- and more...
+
+Most of what we are going to talk about here is about *forecasting* with Python OSS libraries, but is naturally applicable to other domains or languages (ex : `R`, though most of our preliminary study was done for Python libs and frameworks).
 
 ## An inspiring success story
 
