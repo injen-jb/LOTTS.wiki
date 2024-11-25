@@ -373,7 +373,7 @@ Demonstrate the value of a unified approach with real-world examples or prototyp
 | Jan Gasthaus | Software Engineer | Meta | [link](https://https://www.linkedin.com/in/jan-gasthaus/) | no | pending |
 | Jan Rathfelder | Senior Data Scientist | VOIDS | [link](https://https://www.linkedin.com/in/jan-rathfelder-14b36010) | no | pending |
 | Jason Brownlee | Founder | Super Fast Python - Machine Learning Mastery | [link](https://https://www.linkedin.com/in/jasonbrownlee/) | no | pending |
-| Jean-Baptiste Foncin | ML Engineer | BNP Cardif | [link](https://https://www.linkedin.com/in/jean-baptiste-f-77014b21/) | no | pending |
+| Jean-Baptiste Foncin | ML Engineer | BNP Cardif | [link](https://https://www.linkedin.com/in/jean-baptiste-f-77014b21/) | yes | pending |
 | Jeff Tao | CEO | TDengine | [link](https://https://www.linkedin.com/in/jhtao/) | no | pending |
 | Jeffrey Tackes | Global Head of Forecasting, Principal Data Scientist | Kraft Heinz | [link](https://https://www.linkedin.com/in/jeffreytackes/) | no | pending |
 | Juan Camilo Orduz | Principal Data Scientist | PyMC Labs | [link](https://https://www.linkedin.com/in/juanitorduz/) | no | pending |
