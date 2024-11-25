@@ -2,7 +2,7 @@
 
 This project is an initiative to foster a collaborative dialogue between the editors of open-source Time Series libraries and a diverse [group of professionals](#contributors), including developers, data scientists, data engineers, academics, professors, researchers, consultants and forecasters.
 
-The goal of this conversation is to collectively define a *Common Representation of Time Series Operations*, establishing a unified approach for how Time Series data and operations should (ideally) or could (realistically) be handled across the field.
+The [goal of this conversation](#goals) is to collectively define a *Common Representation of Time Series Operations*, establishing a unified approach for how Time Series data and operations should (ideally) or could (realistically) be handled across the field.
 
 The ultimate objective of this initiative is to establish a set of guidelines and best practices for Time Series libraries and frameworks, 
 addressing both their technical architecture and the underlying conceptual framework. 
