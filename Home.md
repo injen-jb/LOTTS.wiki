@@ -61,7 +61,7 @@ In no order of preference :
 - [Facebook Research Kats](https://facebookresearch.github.io/Kats/) : Xiaodong Jiang
 - [Uber Orbit-ML](https://github.com/uber/orbit) : Edwin Ng, Zhishi Wang, Huigang Chen, Steve Yang, Slawek Smyl
 - [Amazon GluonTS](https://ts.gluon.ai/stable/) : Boris Oreshkin
-- [PyTorch Forecasting](https://github.com/sktime/pytorch-forecasting) : Jan Beitner (effort now @Sktime)
+- [PyTorch Forecasting](https://github.com/sktime/pytorch-forecasting) : Jan Beitner (effort now @sktime)
 - [TSAI](https://github.com/timeseriesAI/tsai) : Ignacio Oguiza
 - [Salesforce Merlion](https://github.com/salesforce/Merlion) : Aadyot Bhatnagar
 - [Microsoft FLAML](https://github.com/microsoft/FLAML) : Chi Wang
