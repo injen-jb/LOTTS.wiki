@@ -140,6 +140,7 @@ Time Series Operations are diverse and cover a wide range of domains. This inclu
 - Anomaly detection,
 - Segmentation,
 - Clustering,
+- Causal inference, discovery,
 - and other...
 
 Theses fundamental tasks are often coordinated with pre and/or post operations:
