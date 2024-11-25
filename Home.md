@@ -91,7 +91,7 @@ For a complete approach people from the Foundational Models should also be invit
 - [IBM TinyTimeMixer](https://www.ibm.com/blog/time-series-forecasting/), 
 - [TimeLlama](https://github.com/chenhan97/TimeLlama), 
 - [Moment](https://moment-timeseries-foundation-model.github.io/),
-- and, obviously, [Hugging Face](https://huggingface.co/docs/transformers/model_doc/time_series_transformer) as model registry.
+- and obviously [Hugging Face](https://huggingface.co/docs/transformers/model_doc/time_series_transformer) for model registry + encoder-decoder.
 - *Contribs : complete this list !*
 
 <span style="color:red">=> **AT THIS STAGE NO ONE HAS BEEN CONTACTED YET !**</span>
