@@ -311,7 +311,7 @@ Demonstrate the value of a unified approach with real-world examples or prototyp
 
 | Name      | Position      | Organization  | Link      |  Contacted |  Status |
 |:----------|-------------|-------------|---------|:--------:|--------:|
-| Adam Garson | Head of Marketing | <small>TDengine</small> | [https://www.linkedin.com/in/adamgarson/](https://https://www.linkedin.com/in/adamgarson/)  | no | pending |
+| Adam Garson | Head of Marketing | TDengine | [https://www.linkedin.com/in/adamgarson/](https://https://www.linkedin.com/in/adamgarson/)  | no | pending |
 | Aleksander Molak | Author, Consultant - Causal AI for Everyone | University of Oxford - Lespire.io | [https://www.linkedin.com/in/aleksandermolak/](https://https://www.linkedin.com/in/aleksandermolak/)  | no | pending |
 | Alexander März | Machine Learning Scientist | Adidas | [https://www.linkedin.com/in/alexander-m%C3%A4rz/](https://https://www.linkedin.com/in/alexander-m%C3%A4rz/)  | no | pending |
 | Alexandre Warembourg | Freelance Forecaster | Alexandre Warembourg | [https://www.linkedin.com/in/alexandre-warembourg/](https://https://www.linkedin.com/in/alexandre-warembourg/)  | yes | participating |
