@@ -419,7 +419,7 @@ Demonstrate the value of a unified approach with real-world examples or prototyp
 | Valérian de Thézan de Gaussan | Data Architect | Valérian Engineering | [link](https://https://www.linkedin.com/in/valerian-de-thezan-de-gaussan/) | yes | pending |
 | Wojtek Kuberski | Co-Founder & CTO | NannyML | [link](https://https://www.linkedin.com/in/wojtek-kuberski/) | no | pending |
 | Yann Allioux | AI - Project Lead | EDF R&D | [link](https://https://www.linkedin.com/in/yannallioux/) | no | pending |
-| Yann Lechelle | CEO | :probabl. | [link](https://https://www.linkedin.com/in/ylechelle/) | no | pending |
+| Yann Lechelle | CEO | :probabl. | [link](https://https://www.linkedin.com/in/ylechelle/)  | yes | interested |
 | Ying Fry | Business Manager | International Institute of Forecasters | [link](https://https://www.linkedin.com/in/ying-fry-a34738/) | no | pending |
 
 
