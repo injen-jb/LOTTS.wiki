@@ -76,6 +76,7 @@ Not directly Time Series libraries, but very often present in the practitioners 
 - [DMLC XGBoost](https://tsfresh.readthedocs.io/en/latest/) : Tianqi Chen, Hyunsu Cho
 - [Microsoft LightGBM](https://tsfresh.readthedocs.io/en/latest/)
 - [Stanford ML Group Ngboost](https://github.com/stanfordmlgroup/ngboost)
+- **And obviously** : Pandas, Polars, matplotlib, Plotly, Mapie, *(note : extend)*
 
 <span style="color:red">=> **AT THIS STAGE NO ONE HAS BEEN CONTACTED YET !**</span>
 
