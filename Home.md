@@ -334,11 +334,13 @@ Demonstrate the value of a unified approach with real-world examples or prototyp
 | Caner Türkmen | Senior Applied Scientist | Amazon Web Services | [link](https://https://www.linkedin.com/in/acturkmen/) | no | pending |
 | Carl McBride Ellis | Predictive analyst | SMLC Scientific Machine Learning Consulting | [link](https://https://www.linkedin.com/in/carl-mcbride-ellis/) | no | pending |
 | Christoph Bergmeir | Professor | Universidad de Granada | [link](https://https://www.linkedin.com/in/christoph-bergmeir-00711a14/) | no | pending |
+| Damien Chambon | Founder | Atelier Data | [link](https://https://www.linkedin.com/in/damien-chambon/) | yes | pending |
 | Darko Matovski | CEO | causaLens | [link](https://https://www.linkedin.com/in/matovski/) | no | pending |
 | Diego J. Pedregal | Full Professor of Predictive Analytics | Universidad de Castilla-La Mancha | [link](https://https://www.linkedin.com/in/djpedregal/) | no | pending |
 | Eamonn Keogh | Professor | University of California, Riverside | [link](https://https://www.linkedin.com/in/eamonn-keogh-96ab25143/) | no | pending |
 | Eric Riddoch | Director of ML Platform | | [link](https://https://www.linkedin.com/in/eric-riddoch/) | no | pending |
 | Felipe Angelim | Senior Data Scientist | Mercado Libre | [link](https://https://www.linkedin.com/in/felipe-angelim/) | no | pending |
+| François Goupil | COO | :probabl. - scikit-learn | [link](https://https://www.linkedin.com/in/fran%C3%A7ois-goupil/) | no | pending |
 | Gabriela de Queiroz | Director of AI | Microsoft | [link](https://https://www.linkedin.com/in/gabrieladequeiroz/) | no | pending |
 | Gael Penessot | Data Analytics & AI | Freelance | [link](https://https://www.linkedin.com/in/gael-penessot) | no | pending |
 | Gael Varoquaux | Researcher - Founder | INRIA - :probabl. - scikit-learn | [link](https://https://www.linkedin.com/in/gael-varoquaux-a8391411/) | no | pending |
@@ -348,6 +350,7 @@ Demonstrate the value of a unified approach with real-world examples or prototyp
 | Guillaume Lemaitre | Open-source engineer | :probabl. | [link](https://https://www.linkedin.com/in/guillaume-lemaitre-b9404939/) | no | pending |
 | Guillaume Saupin | CTO | Verteego | [link](https://https://www.linkedin.com/in/guillaume-saupin-5802aa31/) | no | pending |
 | Hadi Kutabi | Research Assistant in AI and Optimization | Karlsruhe Institute of Technology | [link](https://https://www.linkedin.com/in/hadi-kutabi-a44102193/) | no | pending |
+| Iana Iatsun | Artificial Intelligence Specialist | Banque de France | [link](https://https://www.linkedin.com/in/iaiatsun/) | no | pending |
 | Ingrida Steponavičė | Research Fellow | Monach University | [link](https://https://users.monash.edu/~ingridas/) | no | pending |
 | Ivan Svetunkov | Statistical Learning for Demand Forecasting | Lancaster University | [link](https://https://www.linkedin.com/in/isvetunkov/) | no | pending |
 | Jack Rodenberg | Machine Learning and Data Science Consultant | Rheem Manufacturing | [link](https://https://www.linkedin.com/in/jrodenberg/) | no | pending |
@@ -365,6 +368,7 @@ Demonstrate the value of a unified approach with real-world examples or prototyp
 | Kishan Manani | Machine learning and data science consultant | Gucci | [link](https://https://www.linkedin.com/in/kishanmanani/) | no | pending |
 | Konrad Banachewicz | Principal Data Scientist | IKEA AI Lab | [link](https://https://www.linkedin.com/in/konrad-banachewicz/) | no | pending |
 | Laurent Ferrara | Professor of International Economics | SKEMA Centre for Global Risks | [link](https://https://www.linkedin.com/in/laurent-ferrara-963b1812/) | no | pending |
+| Léo Bourrel | CEO | IALab | [link](https://https://www.linkedin.com/in/leobourrel/) | yes | pending |
 | Léon Jouet | Data Scientist | McKinsey & Company | [link](https://https://www.linkedin.com/in/l%C3%A9on-jouet-85387415b/) | no | pending |
 | Leonidas Tsaprounis | Senior Data Scientist | Haleon | [link](https://https://www.linkedin.com/in/leonidas-tsaprounis-302ba882/) | no | pending |
 | Lorenzo Stella | Senior Scientist at | Amazon Web Services | [link](https://https://www.linkedin.com/in/lorenzostella/) | no | pending |
@@ -379,6 +383,7 @@ Demonstrate the value of a unified approach with real-world examples or prototyp
 | Ményssa Cherifa-Luron | IA School | Coach - Teacher | [link](https://https://www.linkedin.com/in/menyssacherifaluron/) | no | pending |
 | Michael Freedman | CTO | TimescaleDB | [link](https://https://www.linkedin.com/in/mfreed/) | no | pending |
 | Miguel Palencia-Olivar | ML Engineering & Data Engineering | Miguel Palencia-Olivar | [link](https://https://www.linkedin.com/in/mpalenciaolivar/) | no | pending |
+| Miguel Palencia-Olivar | Freelance | Miguel Palencia-Olivar | [link](https://https://www.linkedin.com/in/mpalenciaolivar/) | no | pending |
 | Morgan Gautherot | Data Scientist -Youtuber | Freelance - AIForYou | [link](https://https://www.linkedin.com/in/morgan-gautherot-phd-05a227108/) | no | pending |
 | Nick Golding | Professor | Greta R | [link](https://https://www.thekids.org.au/contact-us/our-people/g/nick-golding/) | no | pending |
 | Nick Tierney | Research software engineer | Greta R | [link](https://https://www.njtierney.com/about/) | no | pending |
@@ -411,11 +416,11 @@ Demonstrate the value of a unified approach with real-world examples or prototyp
 | Thomas P | VP of Engineering | Agicap | [link](https://https://www.linkedin.com/in/thomas-p-0664769/) | no | pending |
 | Tim Januschowski | Director of Engineering | Databricks | [link](https://https://www.linkedin.com/in/tim-januschowski/) | no | pending |
 | Tyler Blume | Data Scientist Manager | Newell Brands | [link](https://https://www.linkedin.com/in/tyler-blume/) | no | pending |
+| Valérian de Thézan de Gaussan | Data Architect | Valérian Engineering | [link](https://https://www.linkedin.com/in/valerian-de-thezan-de-gaussan/) | yes | pending |
 | Wojtek Kuberski | Co-Founder & CTO | NannyML | [link](https://https://www.linkedin.com/in/wojtek-kuberski/) | no | pending |
 | Yann Allioux | AI - Project Lead | EDF R&D | [link](https://https://www.linkedin.com/in/yannallioux/) | no | pending |
 | Yann Lechelle | CEO | :probabl. | [link](https://https://www.linkedin.com/in/ylechelle/) | no | pending |
 | Ying Fry | Business Manager | International Institute of Forecasters | [link](https://https://www.linkedin.com/in/ying-fry-a34738/) | no | pending |
-
 
 
 > 🔥 IF YOU FIND YOURSELF HERE AND WANT YOU REMOVED : Contact me @ think@injen.io and I'll remove you from the list immediately.
