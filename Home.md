@@ -297,7 +297,7 @@ Demonstrate the value of a unified approach with real-world examples or prototyp
 
 <span style="color:red">=> **AT THIS STAGE CONTRIBUTORS ARE HYPOTHETICAL !**</span>
 
-> YOU FIND YOUR NAME HERE AND WANT IT REMOVED : Contact me @ think@injen.io and I'll remove you from the list immediately.
+> 🔥 IF YOU FIND YOURSELF HERE AND WANT YOU REMOVED : Contact me @ think@injen.io and I'll remove you from the list immediately.
 
 
 | Name      | Position      | Organization  | Link      |  Contacted |  Status |
@@ -371,4 +371,4 @@ Demonstrate the value of a unified approach with real-world examples or prototyp
 | Yann Allioux|  | EDF | [](https://)  | no | pending |
 | Yann Lechelle| CEO | :probabl. | [](https://)  | no | pending |
 
-> YOU FIND YOUR NAME HERE AND WANT IT REMOVED : Contact me @ think@injen.io and I'll remove you from the list immediately.
+> 🔥 IF YOU FIND YOURSELF HERE AND WANT YOU REMOVED : Contact me @ think@injen.io and I'll remove you from the list immediately.
