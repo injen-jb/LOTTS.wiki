@@ -302,72 +302,105 @@ Demonstrate the value of a unified approach with real-world examples or prototyp
 
 | Name      | Position      | Organization  | Link      |  Contacted |  Status |
 |:----------|:-------------:|:-------------:|:---------:|:--------:|--------:|
-| Adam Garson|  | Tdengine | [](https://)  | no | pending |
-| Aleksander Molak|  |  | [](https://)  | no | pending |
-| Alexander März|  |  | [](https://)  | no | pending |
-| Alexandre Warembourg| Freelance Forecaster | Alexandre Warembourg | [](https://)  | yes | participating |
-| Benedikt Heidrich|  | Mercedes Benz | [](https://)  | no | pending |
-| Benjamin Dubreu|  |  | [](https://)  | no | pending |
-| Bertrand Fabre|  |  | [](https://)  | no | pending |
-| Bohdan Pavlyshenko|  |  | [](https://)  | no | pending |
-| Boris Oreshkin| Principal Scientist | Amazon | [https://www.linkedin.com/in/boris-oreshkin-1710061a](https://www.linkedin.com/in/boris-oreshkin-1710061a)  | no | pending |
-| Brett Kennedy|  |  | [](https://)  | no | pending |
-| Brice Fotzo|  |  | [](https://)  | no | pending |
-| Campbell Brown|  |  | [](https://)  | no | pending |
-| Diego J. Pedregal|  |  | [](https://)  | no | pending |
-| Eric Riddoch|  |  | [](https://)  | no | pending |
-| Felipe Angelim|  |  | [](https://)  | no | pending |
-| Gabriela de Queiroz|  |  | [](https://)  | no | pending |
-| Gael Varoquaux| Researcher - Founder | INRIA - :probabl. - scikit-learn | [https://www.linkedin.com/in/gael-varoquaux-a8391411/](https://www.linkedin.com/in/gael-varoquaux-a8391411/)  | no | pending |
-| Geoffrey Négiar|  |  | [](https://)  | no | pending |
-| <nobr>Guillaume Lemaitre</nobr> | Open-source engineer | :probabl. | [https://www.linkedin.com/in/guillaume-lemaitre-b9404939/](https://www.linkedin.com/in/guillaume-lemaitre-b9404939/)  | no | pending |
-| Guillaume Saupin | Executive Partner & CTO | Verteego | [https://www.linkedin.com/in/guillaume-saupin-5802aa31/](https://www.linkedin.com/in/guillaume-saupin-5802aa31/)  | no | pending |
-| Hadi Kutabi|  |  | [](https://)  | no | pending |
-| Ivan Svetunkov|  |  | [](https://)  | no | pending |
-| Jack Rodenberg|  |  | [](https://)  | no | pending |
-| Jakub Figura|  |  | [](https://)  | no | pending |
-| Jan Rathfelder|  |  | [](https://)  | no | pending |
-| Jeff Tao| CEO | TDengine | [](https://)  | no | pending |
-| Jeffrey Tackes |  |  | [](https://)  | no | pending |
-| Juan Camilo Orduz|  |  | [](https://)  | no | pending |
-| Julien Borrel| CEO | injen.io | <a href='https://injen.io' target='_blank'>injen.io</a>  | yes | participating |
-| Karim Khatib |  |  | [](https://)  | no | pending |
-| Kishan Manani|  |  | [](https://)  | no | pending |
-| Konrad Banachewicz|  |  | [](https://)  | no | pending |
-| Leonidas Tsaprounis| Senior Data Scientist | Haleon | [](https://)  | no | pending |
-| Lucas Bertola|  | Agicap | [](https://)  | no | pending |
-| Manu Joseph |  |  | [](https://)  | no | pending |
-| Marco Cerliani | Data Scientist  | A2A | [https://www.linkedin.com/in/marco-cerliani-b0bba714b/](https://www.linkedin.com/in/marco-cerliani-b0bba714b/)  | no | pending |
-| Marco Gorelli|  | Narwhals | [](https://)  | no | pending |
-| Marco Peixeiro|  |  | [](https://)  | no | pending |
-| Mark Tenenholtz|  |  | [](https://)  | no | pending |
-| Matt Dancho|  |  | [](https://)  | no | pending |
-| Ményssa Cherifa-Luron|  |  | [](https://)  | no | pending |
-| Michael Freedman|  | TimescaleDB | [](https://)  | no | pending |
-| Miguel Palencia-Olivar|  |  | [](https://)  | no | pending |
-| Moiz Qureshi|  |  | [](https://)  | no | pending |
-| Nicolas Vandeput|  |  | [](https://)  | no | pending |
-| Niels Bantilan|  |  | [](https://)  | no | pending |
-| Olivier Grisel|  | :probabl. | [](https://)  | no | pending |
-| Paul Dix|  | InfluxDB | [](https://)  | no | pending |
-| Peter Cotton| Founder | Microprediction | [](https://)  | no | pending |
-| Philip Stubbs|  |  | [](https://)  | no | pending |
-| Quentin Gallea|  |  | [](https://)  | no | pending |
-| Ritchie Vink|  | Polars | [](https://)  | no | pending |
-| Sankalp Gilda|  |  | [](https://)  | no | pending |
-| Santiago Valdarrama|  |  | [](https://)  | no | pending |
-| Santiago Viquez|  | NannyML | [](https://)  | no | pending |
-| Sean Law|  |  | [](https://)  | no | pending |
-| Selma Souihel|  | INRIA | [](https://)  | no | pending |
-| Simon Müller|  | Data Zoo GmbH | [](https://)  | no | pending |
-| Sławek Smyl|  |  | [](https://)  | no | pending |
-| Soledad Galli|  |  | [](https://)  | no | pending |
-| Stefan Brenner|  |  | [](https://)  | no | pending |
-| Syed Afroz|  |  | [](https://)  | no | pending |
-| Thomas P|  | Agicap | [](https://)  | no | pending |
-| Tyler Blume|  |  | [](https://)  | no | pending |
-| Wojtek Kuberski|  | NannyML | [](https://)  | no | pending |
-| Yann Allioux|  | EDF | [](https://)  | no | pending |
-| Yann Lechelle| CEO | :probabl. | [](https://)  | no | pending |
+| Adam Garson | Head of Marketing | TDengine | [https://www.linkedin.com/in/adamgarson/](https://https://www.linkedin.com/in/adamgarson/)  | no | pending |
+| Aleksander Molak | Author, Consultant - Causal AI for Everyone | University of Oxford - Lespire.io | [https://www.linkedin.com/in/aleksandermolak/](https://https://www.linkedin.com/in/aleksandermolak/)  | no | pending |
+| Alexander März | Machine Learning Scientist | Adidas | [https://www.linkedin.com/in/alexander-m%C3%A4rz/](https://https://www.linkedin.com/in/alexander-m%C3%A4rz/)  | no | pending |
+| Alexandre Warembourg | Freelance Forecaster | Alexandre Warembourg | [https://www.linkedin.com/in/alexandre-warembourg/](https://https://www.linkedin.com/in/alexandre-warembourg/)  | yes | participating |
+| andriy burkov | Machine Learning Lead | TalentNeuron | [https://www.linkedin.com/in/andriyburkov/](https://https://www.linkedin.com/in/andriyburkov/)  | no | pending |
+| Anna SIMONI | Senior researcher | CNRS  | [https://sites.google.com/view/simonianna/home](https://https://sites.google.com/view/simonianna/home)  | no | pending |
+| Benedikt Heidrich | Data Scientist | Mercedes Benz - SKTime | [https://www.linkedin.com/in/benedikt-heidrich/](https://https://www.linkedin.com/in/benedikt-heidrich/)  | no | pending |
+| Benjamin Dubreu | Freelance DataExpert | data-upskilling | [https://www.linkedin.com/in/benjamin-dubreu-data/](https://https://www.linkedin.com/in/benjamin-dubreu-data/)  | no | pending |
+| Bertrand Fabre | Data Engineer Freelance | Bertrand Fabre | [https://www.linkedin.com/in/bertrandfabre/](https://https://www.linkedin.com/in/bertrandfabre/)  | no | pending |
+| Bin Jiang | Senior Manager | Commonwealth Bank | [https://www.linkedin.com/in/bin-jiang-44918b28/](https://https://www.linkedin.com/in/bin-jiang-44918b28/)  | no | pending |
+| Bohdan Pavlyshenko | Senior Data Scientist | Base Operations | [https://www.linkedin.com/in/bpavlyshenko/](https://https://www.linkedin.com/in/bpavlyshenko/)  | no | pending |
+| Boris Oreshkin | Principal Scientist | Amazon | [https://www.linkedin.com/in/boris-oreshkin-1710061a/](https://https://www.linkedin.com/in/boris-oreshkin-1710061a/)  | no | pending |
+| Brett Kennedy | Data Scientist - Book Author | Hogan88 | [https://www.linkedin.com/in/wbkenn/](https://https://www.linkedin.com/in/wbkenn/)  | no | pending |
+| Brice Fotzo | Tech Lead | HephIA | [https://www.linkedin.com/in/bricefotzo/](https://https://www.linkedin.com/in/bricefotzo/)  | no | pending |
+| Campbell Brown | CEO | PredictHQ | [https://www.linkedin.com/in/campbellbrown/](https://https://www.linkedin.com/in/campbellbrown/)  | no | pending |
+| Caner Türkmen | Senior Applied Scientist | Amazon Web Services | [https://www.linkedin.com/in/acturkmen/](https://https://www.linkedin.com/in/acturkmen/)  | no | pending |
+| Carl McBride Ellis | Predictive analyst | SMLC Scientific Machine Learning Consulting | [https://www.linkedin.com/in/carl-mcbride-ellis/](https://https://www.linkedin.com/in/carl-mcbride-ellis/)  | no | pending |
+| Christoph Bergmeir | Professor | Universidad de Granada | [https://www.linkedin.com/in/christoph-bergmeir-00711a14/](https://https://www.linkedin.com/in/christoph-bergmeir-00711a14/)  | no | pending |
+| Darko Matovski | CEO | causaLens | [https://www.linkedin.com/in/matovski/](https://https://www.linkedin.com/in/matovski/)  | no | pending |
+| Diego J. Pedregal | Full Professor of Predictive Analytics | Universidad de Castilla-La Mancha | [https://www.linkedin.com/in/djpedregal/](https://https://www.linkedin.com/in/djpedregal/)  | no | pending |
+| Eamonn Keogh | Professor | University of California, Riverside | [https://www.linkedin.com/in/eamonn-keogh-96ab25143/](https://https://www.linkedin.com/in/eamonn-keogh-96ab25143/)  | no | pending |
+| Eric Riddoch | Director of ML Platform |  | [https://www.linkedin.com/in/eric-riddoch/](https://https://www.linkedin.com/in/eric-riddoch/)  | no | pending |
+| Felipe Angelim | Senior Data Scientist | Mercado Libre | [https://www.linkedin.com/in/felipe-angelim/](https://https://www.linkedin.com/in/felipe-angelim/)  | no | pending |
+| Gabriela de Queiroz | Director of AI | Microsoft | [https://www.linkedin.com/in/gabrieladequeiroz/](https://https://www.linkedin.com/in/gabrieladequeiroz/)  | no | pending |
+| Gael Penessot | Data Analytics & AI | Freelance | [https://www.linkedin.com/in/gael-penessot](https://https://www.linkedin.com/in/gael-penessot)  | no | pending |
+| Gael Varoquaux | Researcher - Founder | INRIA - :probabl. - scikit-learn | [https://www.linkedin.com/in/gael-varoquaux-a8391411/](https://https://www.linkedin.com/in/gael-varoquaux-a8391411/)  | no | pending |
+| Gary Deng | Senior Data Analytics Advisor | Prospera | [https://www.linkedin.com/in/gary-minfeng-deng/](https://https://www.linkedin.com/in/gary-minfeng-deng/)  | no | pending |
+| Geoffrey Négiar | Founder - CEO | The Forecasting Company | [https://www.linkedin.com/in/geoffrey-negiar/](https://https://www.linkedin.com/in/geoffrey-negiar/)  | no | pending |
+| George Athanasopoulos | Associate Professor | Monash University - President, International Institute of Forecasters | [https://research.monash.edu/en/persons/george-athanasopoulos](https://https://research.monash.edu/en/persons/george-athanasopoulos)  | no | pending |
+| Guillaume Lemaitre | Open-source engineer |  :probabl. | [https://www.linkedin.com/in/guillaume-lemaitre-b9404939/](https://https://www.linkedin.com/in/guillaume-lemaitre-b9404939/)  | no | pending |
+| Guillaume Saupin | CTO | Verteego | [https://www.linkedin.com/in/guillaume-saupin-5802aa31/](https://https://www.linkedin.com/in/guillaume-saupin-5802aa31/)  | no | pending |
+| Hadi Kutabi | Research Assistant in AI and Optimization | Karlsruhe Institute of Technology | [https://www.linkedin.com/in/hadi-kutabi-a44102193/](https://https://www.linkedin.com/in/hadi-kutabi-a44102193/)  | no | pending |
+| Ingrida Steponavičė | Research Fellow | Monach University | [https://users.monash.edu/~ingridas/](https://https://users.monash.edu/~ingridas/)  | no | pending |
+| Ivan Svetunkov | Statistical Learning for Demand Forecasting | Lancaster University | [https://www.linkedin.com/in/isvetunkov/](https://https://www.linkedin.com/in/isvetunkov/)  | no | pending |
+| Jack Rodenberg | Machine Learning and Data Science Consultant | Rheem Manufacturing | [https://www.linkedin.com/in/jrodenberg/](https://https://www.linkedin.com/in/jrodenberg/)  | no | pending |
+| Jakub Figura | Data Scientist Consultant | Lingaro | [https://www.linkedin.com/in/jakubfigura/](https://https://www.linkedin.com/in/jakubfigura/)  | no | pending |
+| Jan Gasthaus | Software Engineer | Meta | [https://www.linkedin.com/in/jan-gasthaus/](https://https://www.linkedin.com/in/jan-gasthaus/)  | no | pending |
+| Jan Rathfelder | Senior Data Scientist | VOIDS | [https://www.linkedin.com/in/jan-rathfelder-14b36010](https://https://www.linkedin.com/in/jan-rathfelder-14b36010)  | no | pending |
+| Jason Brownlee | Founder |  Super Fast Python - Machine Learning Mastery | [https://www.linkedin.com/in/jasonbrownlee/](https://https://www.linkedin.com/in/jasonbrownlee/)  | no | pending |
+| Jean-Baptiste Foncin | ML Engineer | BNP Cardif | [https://www.linkedin.com/in/jean-baptiste-f-77014b21/](https://https://www.linkedin.com/in/jean-baptiste-f-77014b21/)  | no | pending |
+| Jeff Tao | CEO | TDengine | [https://www.linkedin.com/in/jhtao/](https://https://www.linkedin.com/in/jhtao/)  | no | pending |
+| Jeffrey Tackes | Global Head of Forecasting, Principal Data Scientist | Kraft Heinz | [https://www.linkedin.com/in/jeffreytackes/](https://https://www.linkedin.com/in/jeffreytackes/)  | no | pending |
+| Juan Camilo Orduz | Principal Data Scientist | PyMC Labs | [https://www.linkedin.com/in/juanitorduz/](https://https://www.linkedin.com/in/juanitorduz/)  | no | pending |
+| Julien Borrel | CEO | injen.io | [https://www.linkedin.com/in/injenio/](https://https://www.linkedin.com/in/injenio/)  | yes | participating |
+| Karim Khatib | Supply Chain Consultant | EyeOn | [https://www.linkedin.com/in/karim-khatib/](https://https://www.linkedin.com/in/karim-khatib/)  | no | pending |
+| Karim Tadjeddine | Co-Founder and Senior Advisor | Partech Impact Fund | [https://www.linkedin.com/in/karimtadjeddine](https://https://www.linkedin.com/in/karimtadjeddine)  | no | pending |
+| Kishan Manani | Machine learning and data science consultant | Gucci | [https://www.linkedin.com/in/kishanmanani/](https://https://www.linkedin.com/in/kishanmanani/)  | no | pending |
+| Konrad Banachewicz | Principal Data Scientist | IKEA AI Lab | [https://www.linkedin.com/in/konrad-banachewicz/](https://https://www.linkedin.com/in/konrad-banachewicz/)  | no | pending |
+| Laurent Ferrara | Professor of International Economics | SKEMA Centre for Global Risks | [https://www.linkedin.com/in/laurent-ferrara-963b1812/](https://https://www.linkedin.com/in/laurent-ferrara-963b1812/)  | no | pending |
+| Léon Jouet | Data Scientist | McKinsey & Company | [https://www.linkedin.com/in/l%C3%A9on-jouet-85387415b/](https://https://www.linkedin.com/in/l%C3%A9on-jouet-85387415b/)  | no | pending |
+| Leonidas Tsaprounis | Senior Data Scientist | Haleon | [https://www.linkedin.com/in/leonidas-tsaprounis-302ba882/](https://https://www.linkedin.com/in/leonidas-tsaprounis-302ba882/)  | no | pending |
+| Lorenzo Stella | Senior Scientist at  | Amazon Web Services | [https://www.linkedin.com/in/lorenzostella/](https://https://www.linkedin.com/in/lorenzostella/)  | no | pending |
+| Lucas Bertola | Founder & CTO | Agicap | [https://www.linkedin.com/in/lucas-bertola/](https://https://www.linkedin.com/in/lucas-bertola/)  | no | pending |
+| Manu Joseph | Data Scientist  | Walmart Global Tech India | [https://www.linkedin.com/in/manujosephv/](https://https://www.linkedin.com/in/manujosephv/)  | no | pending |
+| Marco Cerliani | Data Scientist | A2A | [https://www.linkedin.com/in/marco-cerliani-b0bba714b/](https://https://www.linkedin.com/in/marco-cerliani-b0bba714b/)  | no | pending |
+| Marco Gorelli | Senior Software Engineer | Quansight Labs | [https://www.linkedin.com/in/marcogorelli/](https://https://www.linkedin.com/in/marcogorelli/)  | no | pending |
+| Marco Peixeiro | Senior AI Scientist | Nixtla | [https://www.linkedin.com/in/marco-peixeiro/](https://https://www.linkedin.com/in/marco-peixeiro/)  | no | pending |
+| Mark Tenenholtz | VP of Data Science | Predelo | [https://www.linkedin.com/in/mark-tenenholtz-173a3a122/](https://https://www.linkedin.com/in/mark-tenenholtz-173a3a122/)  | no | pending |
+| Matt Dancho | Founder | Business Science | [https://www.linkedin.com/in/mattdancho/](https://https://www.linkedin.com/in/mattdancho/)  | no | pending |
+| Maurice NDiaye | Founder & CEO | Descartes & Mauss | [https://www.linkedin.com/in/maurice-ndiaye-543b2721/](https://https://www.linkedin.com/in/maurice-ndiaye-543b2721/)  | no | pending |
+| Ményssa Cherifa-Luron | IA School | Coach - Teacher | [https://www.linkedin.com/in/menyssacherifaluron/](https://https://www.linkedin.com/in/menyssacherifaluron/)  | no | pending |
+| Michael Freedman | CTO | TimescaleDB | [https://www.linkedin.com/in/mfreed/](https://https://www.linkedin.com/in/mfreed/)  | no | pending |
+| Miguel Palencia-Olivar | ML Engineering & Data Engineering | Miguel Palencia-Olivar | [https://www.linkedin.com/in/mpalenciaolivar/](https://https://www.linkedin.com/in/mpalenciaolivar/)  | no | pending |
+| Morgan Gautherot | Data Scientist -Youtuber | Freelance - AIForYou | [https://www.linkedin.com/in/morgan-gautherot-phd-05a227108/](https://https://www.linkedin.com/in/morgan-gautherot-phd-05a227108/)  | no | pending |
+| Nick Golding | Professor | Greta R | [https://www.thekids.org.au/contact-us/our-people/g/nick-golding/](https://https://www.thekids.org.au/contact-us/our-people/g/nick-golding/)  | no | pending |
+| Nick Tierney | Research software engineer | Greta R | [https://www.njtierney.com/about/](https://https://www.njtierney.com/about/)  | no | pending |
+| Nicolas Vandeput | CEO & Founder | SupChains | [https://www.linkedin.com/in/vandeputnicolas/](https://https://www.linkedin.com/in/vandeputnicolas/)  | no | pending |
+| Niels Bantilan | Chief ML Engineer | Union.ai - Pandas | [https://www.linkedin.com/in/nbantilan/](https://https://www.linkedin.com/in/nbantilan/)  | no | pending |
+| Olivier Grisel | Machine Learning Engineer | :probabl. | [https://www.linkedin.com/in/oliviergrisel/](https://https://www.linkedin.com/in/oliviergrisel/)  | no | pending |
+| Pascal Mignon | Data Scientist | QuantumBlack | [https://www.linkedin.com/in/pascalmignon/](https://https://www.linkedin.com/in/pascalmignon/)  | no | pending |
+| Pau Labarta Bajo | Freelance | The Real-World ML guy | [https://www.linkedin.com/in/pau-labarta-bajo-4432074b/](https://https://www.linkedin.com/in/pau-labarta-bajo-4432074b/)  | no | pending |
+| Paul Dix | CTO | InfluxDB | [https://www.linkedin.com/in/pauldix/](https://https://www.linkedin.com/in/pauldix/)  | no | pending |
+| Peter Cotton | Founder | Microprediction | [https://www.linkedin.com/in/petercotton/](https://https://www.linkedin.com/in/petercotton/)  | no | pending |
+| Philip Stubbs | Partner | Atlantic Insight | [https://www.linkedin.com/in/philipandrewstubbs/](https://https://www.linkedin.com/in/philipandrewstubbs/)  | no | pending |
+| Puwasala Gamakumara | Research Fellow | Monash University | [https://puwasala.netlify.app/](https://https://puwasala.netlify.app/)  | no | pending |
+| Quentin Gallea | Founder | The Causal Mindset | [https://www.linkedin.com/in/quentin-gallea-phd/](https://https://www.linkedin.com/in/quentin-gallea-phd/)  | no | pending |
+| Ritchie Vink | CEO & Co-Founder | Polars | [https://www.linkedin.com/in/ritchievink/](https://https://www.linkedin.com/in/ritchievink/)  | no | pending |
+| RobJHyndman | Professor of Statistics | Monash University | [https://robjhyndman.com/about/](https://https://robjhyndman.com/about/)  | no | pending |
+| Robert Fildes | Distinguished Professor | Lancaster University | [https://www.linkedin.com/in/robert-fildes-9b70181/](https://https://www.linkedin.com/in/robert-fildes-9b70181/)  | no | pending |
+| Sankalp Gilda | Machine Learning Engineer | Stealth | [https://www.linkedin.com/in/sankalp-gilda/](https://https://www.linkedin.com/in/sankalp-gilda/)  | no | pending |
+| Santiago Valdarrama | Founder | Tideily | [https://www.linkedin.com/in/svpino/](https://https://www.linkedin.com/in/svpino/)  | no | pending |
+| Santiago Viquez | Machine Learning Developer Advocate | NannyML | [https://www.linkedin.com/in/santiagoviquez/](https://https://www.linkedin.com/in/santiagoviquez/)  | no | pending |
+| Sean M. Law | Principal Data Scientist | Charles Schwab - Stumpy | [https://www.linkedin.com/in/seanmylaw/](https://https://www.linkedin.com/in/seanmylaw/)  | no | pending |
+| Selma Souihel | P16 Project Head | INRIA - P16 Project | [https://www.linkedin.com/in/selma-souihel-phd-b33a151a5/](https://https://www.linkedin.com/in/selma-souihel-phd-b33a151a5/)  | no | pending |
+| Sevvandi Kandanaarachchi | Senior Research Scientist Kandanaarachchi | CSIRO | [https://sevvandi.netlify.app/](https://https://sevvandi.netlify.app/)  | no | pending |
+| Shu Fan | Senior Research Fellow | Monash University | [https://users.monash.edu.au/~shufan/](https://https://users.monash.edu.au/~shufan/)  | no | pending |
+| Simon Müller | CEO, Co-Founder | Data Zoo GmbH | [https://www.linkedin.com/in/simon-m%C3%BCller/](https://https://www.linkedin.com/in/simon-m%C3%BCller/)  | no | pending |
+| Sławek Smyl | Distinguished Data Scientist | Walmart | [https://www.linkedin.com/in/s%C5%82awek-smyl-b40b325/](https://https://www.linkedin.com/in/s%C5%82awek-smyl-b40b325/)  | no | pending |
+| Soledad Galli | Data scientist | Train In Data - Feature-engine | [https://www.linkedin.com/in/syed-afroz-70939914/](https://https://www.linkedin.com/in/syed-afroz-70939914/)  | no | pending |
+| Spyros Makridakis | Professor | University of Nicosia - INSEAD | [https://www.linkedin.com/in/spyros-makridakis-b2ba5a52/](https://https://www.linkedin.com/in/spyros-makridakis-b2ba5a52/)  | no | pending |
+| Syed Afroz | Kaggle Grandmaster | Freelance | [https://www.linkedin.com/in/syed-afroz-70939914/](https://https://www.linkedin.com/in/syed-afroz-70939914/)  | no | pending |
+| Thierry Moudiki | Senior Data scientist | techtonique.net | [https://www.linkedin.com/in/thierry-moudiki/](https://https://www.linkedin.com/in/thierry-moudiki/)  | no | pending |
+| Thomas P | VP of Engineering | Agicap | [https://www.linkedin.com/in/thomas-p-0664769/](https://https://www.linkedin.com/in/thomas-p-0664769/)  | no | pending |
+| Tim Januschowski | Director of Engineering | Databricks | [https://www.linkedin.com/in/tim-januschowski/](https://https://www.linkedin.com/in/tim-januschowski/)  | no | pending |
+| Tyler Blume | Data Scientist Manager | Newell Brands | [https://www.linkedin.com/in/tyler-blume/](https://https://www.linkedin.com/in/tyler-blume/)  | no | pending |
+| Wojtek Kuberski | Co-Founder & CTO | NannyML | [https://www.linkedin.com/in/wojtek-kuberski/](https://https://www.linkedin.com/in/wojtek-kuberski/)  | no | pending |
+| Yann Allioux | AI - Project Lead | EDF R&D | [https://www.linkedin.com/in/yannallioux/](https://https://www.linkedin.com/in/yannallioux/)  | no | pending |
+| Yann Lechelle | CEO | :probabl. | [https://www.linkedin.com/in/ylechelle/](https://https://www.linkedin.com/in/ylechelle/)  | no | pending |
+| Ying Fry | Business Manager | International Institute of Forecasters | [https://www.linkedin.com/in/ying-fry-a34738/](https://https://www.linkedin.com/in/ying-fry-a34738/)  | no | pending |
+
 
 > 🔥 IF YOU FIND YOURSELF HERE AND WANT YOU REMOVED : Contact me @ think@injen.io and I'll remove you from the list immediately.
