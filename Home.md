@@ -80,6 +80,21 @@ Not directly Time Series libraries, but very often present in the practitioners 
 - **And obviously** : Pandas, Polars, matplotlib, Numpy, Scipy, Plotly, PyMC3, Mapie, Shap,...
 - *note to contribs : extend this list with other toolkits of interest, like causal, feature selection/generation, model supervision, etc*
 
+For a complete approach people from the Foundational Models should also be invited to join the conversation. However not directly facing the end-user, the models they provide and their new ideas should be brought to the table:
+
+*in no particular order*
+
+- [Salesforce Moirai](https://www.salesforce.com/blog/moirai/), 
+- [AWS Chronos](https://www.amazon.science/code-and-datasets/chronos-learning-the-language-of-time-series), 
+- [Microsoft, Nixla TimeGPT-1](https://docs.nixtla.io/), 
+- [Google Research TimesFM](https://github.com/google-research/timesfm), 
+- [IBM TinyTimeMixer](https://www.ibm.com/blog/time-series-forecasting/), 
+- [TimeLlama](https://github.com/chenhan97/TimeLlama), 
+- [Moment](https://moment-timeseries-foundation-model.github.io/);
+- and, obviously, [huggingface](https://huggingface.co/docs/transformers/model_doc/time_series_transformer)
+
+*Contribs : complete this list !*
+
 <span style="color:red">=> **AT THIS STAGE NO ONE HAS BEEN CONTACTED YET !**</span>
 
 #### Distinction between business oriented editors and others
