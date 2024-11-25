@@ -424,10 +424,10 @@ Demonstrate the value of a unified approach with real-world examples or prototyp
 | Shu Fan | Senior Research Fellow | Monash University | [link](https://https://users.monash.edu.au/~shufan/) | no | pending |
 | Simon Müller | CEO, Co-Founder | Data Zoo GmbH | [link](https://https://www.linkedin.com/in/simon-m%C3%BCller/) | no | pending |
 | Sławek Smyl | Distinguished Data Scientist | Walmart | [link](https://https://www.linkedin.com/in/s%C5%82awek-smyl-b40b325/) | no | pending |
-| Soledad Galli | Data scientist | Train In Data - Feature-engine | [link](https://https://www.linkedin.com/in/syed-afroz-70939914/) | no | pending |
+| Soledad Galli | Data scientist | Train In Data - Feature-engine | [link](https://https://www.linkedin.com/in/syed-afroz-70939914/) | yes | pending |
 | Spyros Makridakis | Professor | University of Nicosia - INSEAD | [link](https://https://www.linkedin.com/in/spyros-makridakis-b2ba5a52/) | no | pending |
 | Syed Afroz | Kaggle Grandmaster | Freelance | [link](https://https://www.linkedin.com/in/syed-afroz-70939914/) | no | pending |
-| Thierry Moudiki | Senior Data scientist | techtonique.net | [link](https://https://www.linkedin.com/in/thierry-moudiki/) | no | pending |
+| Thierry Moudiki | Senior Data scientist | techtonique.net | [link](https://https://www.linkedin.com/in/thierry-moudiki/) | yes | interested |
 | Thomas P | VP of Engineering | Agicap | [link](https://https://www.linkedin.com/in/thomas-p-0664769/) | no | pending |
 | Tim Januschowski | Director of Engineering | Databricks | [link](https://https://www.linkedin.com/in/tim-januschowski/) | no | pending |
 | Tyler Blume | Data Scientist Manager | Newell Brands | [link](https://https://www.linkedin.com/in/tyler-blume/) | no | pending |
