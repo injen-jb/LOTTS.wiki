@@ -84,14 +84,14 @@ For a complete approach people from the Foundational Models should also be invit
 
 *In no particular order*
 
-- [Salesforce Moirai](https://www.salesforce.com/blog/moirai/), 
-- [AWS Chronos](https://www.amazon.science/code-and-datasets/chronos-learning-the-language-of-time-series), 
-- [Microsoft, Nixtla TimeGPT-1](https://docs.nixtla.io/), 
-- [Google Research TimesFM](https://github.com/google-research/timesfm), 
-- [IBM TinyTimeMixer](https://www.ibm.com/blog/time-series-forecasting/), 
-- [TimeLlama](https://github.com/chenhan97/TimeLlama), 
-- [Moment](https://moment-timeseries-foundation-model.github.io/),
-- and obviously [Hugging Face](https://huggingface.co/docs/transformers/model_doc/time_series_transformer) for model registry + encoder-decoder.
+- [Salesforce Moirai](https://www.salesforce.com/blog/moirai/)
+- [AWS Chronos](https://www.amazon.science/code-and-datasets/chronos-learning-the-language-of-time-series)
+- [Microsoft, Nixtla TimeGPT-1](https://docs.nixtla.io/)
+- [Google Research TimesFM](https://github.com/google-research/timesfm)
+- [IBM TinyTimeMixer](https://www.ibm.com/blog/time-series-forecasting/)
+- [TimeLlama](https://github.com/chenhan97/TimeLlama)
+- [Moment](https://moment-timeseries-foundation-model.github.io/)
+- and obviously [Hugging Face](https://huggingface.co/docs/transformers/model_doc/time_series_transformer) for model registry + encoder-decoder
 - *Contribs : complete this list !*
 
 <span style="color:red">=> **AT THIS STAGE NO ONE HAS BEEN CONTACTED YET !**</span>
