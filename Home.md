@@ -45,7 +45,7 @@ This is a fast-evolving and dynamic field, with new ideas and contributions shap
 
 We aim to engage with the editors of the Time Series open-source libraries community. This includes well-established institutions, startups, academics, and independent contributors.
 
-At this stage, we have shared this document with a select group of editors, informally referred to as the "Big Players," due to their significant impact and influence in the field.
+At this stage, ~~we have shared~~ this document with a select group of editors, informally referred to as the "Big Players," due to their significant impact and influence in the field.
 
 This selection is not intended to exclude others but is instead based on an initial assessment of the current landscape. Our goal is to ensure that early discussions include contributors with substantial experience and reach, providing a strong foundation for broader collaboration as the initiative evolves.
 
