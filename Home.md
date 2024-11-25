@@ -318,27 +318,26 @@ Demonstrate the value of a unified approach with real-world examples or prototyp
 | Eric Riddoch|  |  | [](https://)  | no | pending |
 | Felipe Angelim|  |  | [](https://)  | no | pending |
 | Gabriela de Queiroz|  |  | [](https://)  | no | pending |
-| Gael Varoquaux|  | INRIA - scikit-learn | [](https://)  | no | pending |
+| Gael Varoquaux| Researcher - Founder | INRIA - :probabl. - scikit-learn | [https://www.linkedin.com/in/gael-varoquaux-a8391411/](https://www.linkedin.com/in/gael-varoquaux-a8391411/)  | no | pending |
 | Geoffrey Négiar|  |  | [](https://)  | no | pending |
-| Guillaume Lemaitre|  |  | [](https://)  | no | pending |
-| Guillaume Saupin|  | Verteego | [](https://)  | no | pending |
+| Guillaume Lemaitre| Open-source engineer | :probabl. | [https://www.linkedin.com/in/guillaume-lemaitre-b9404939/](https://www.linkedin.com/in/guillaume-lemaitre-b9404939/)  | no | pending |
+| Guillaume Saupin | Executive Partner & CTO | Verteego | [https://www.linkedin.com/in/guillaume-saupin-5802aa31/](https://www.linkedin.com/in/guillaume-saupin-5802aa31/)  | no | pending |
 | Hadi Kutabi|  |  | [](https://)  | no | pending |
 | Ivan Svetunkov|  |  | [](https://)  | no | pending |
 | Jack Rodenberg|  |  | [](https://)  | no | pending |
 | Jakub Figura|  |  | [](https://)  | no | pending |
 | Jan Rathfelder|  |  | [](https://)  | no | pending |
 | Jeff Tao| CEO | TDengine | [](https://)  | no | pending |
-| Jeffrey Tackes|  |  | [](https://)  | no | pending |
+| Jeffrey Tackes |  |  | [](https://)  | no | pending |
 | Juan Camilo Orduz|  |  | [](https://)  | no | pending |
 | Julien Borrel| CEO | injen.io | <a href='https://injen.io' target='_blank'>injen.io</a>  | yes | participating |
-| Karim Khatib|  |  | [](https://)  | no | pending |
-| Kishan Manani|  |  | [](https://)  | no | pending |
+| Karim Khatib |  |  | [](https://)  | no | pending |
 | Kishan Manani|  |  | [](https://)  | no | pending |
 | Konrad Banachewicz|  |  | [](https://)  | no | pending |
 | Leonidas Tsaprounis| Senior Data Scientist | Haleon | [](https://)  | no | pending |
 | Lucas Bertola|  | Agicap | [](https://)  | no | pending |
-| Manu Joseph|  |  | [](https://)  | no | pending |
-| Marco Cerlani|  |  | [](https://)  | no | pending |
+| Manu Joseph |  |  | [](https://)  | no | pending |
+| Marco Cerliani | Data Scientist  | A2A | [https://www.linkedin.com/in/marco-cerliani-b0bba714b/](https://www.linkedin.com/in/marco-cerliani-b0bba714b/)  | no | pending |
 | Marco Gorelli|  | Narwhals | [](https://)  | no | pending |
 | Marco Peixeiro|  |  | [](https://)  | no | pending |
 | Mark Tenenholtz|  |  | [](https://)  | no | pending |
