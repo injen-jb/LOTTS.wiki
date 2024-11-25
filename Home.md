@@ -80,7 +80,7 @@ Not directly Time Series libraries, but very often present in the practitioners 
 - **And obviously** : Pandas, Polars, matplotlib, Numpy, Scipy, Plotly, PyMC3, Mapie, Shap,...
 - *note to contribs : extend this list with other toolkits of interest, like causal, feature selection/generation, model supervision, etc*
 
-For a complete approach people from the Foundational Models should also be invited to join the conversation. However not directly facing the end-user, the models they provide and their new ideas should be brought to the table:
+🔥 For a more complete approach people from the Foundational Models community should be invited to join the conversation. However not directly facing the end-user, the models they provide and their new ideas should be brought to the table:
 
 *In no particular order*
 
