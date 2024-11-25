@@ -51,6 +51,8 @@ This selection is not intended to exclude others but is instead based on an init
 
 In no order of preference :
 
+*Sorry in advance if we missed some authors and contribs...*
+
 - [NixtlaVerse](https://www.nixtla.io/) : Max Mergenthaler, José Morales, AzulGarza
 - [Darts by Unit8](https://unit8.com/fr/darts-fr/) : Julien Herzen
 - [sktime](https://www.sktime.net/) : Franz Király
