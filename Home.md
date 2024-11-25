@@ -305,12 +305,12 @@ Demonstrate the value of a unified approach with real-world examples or prototyp
 | Adam Garson|  | Tdengine | [](https://)  | no | pending |
 | Aleksander Molak|  |  | [](https://)  | no | pending |
 | Alexander März|  |  | [](https://)  | no | pending |
-| Alexandre Warembourg|  |  | [](https://)  | yes | participating |
+| Alexandre Warembourg| Freelance Forecaster | Alexandre Warembourg | [](https://)  | yes | participating |
 | Benedikt Heidrich|  | Mercedes Benz | [](https://)  | no | pending |
 | Benjamin Dubreu|  |  | [](https://)  | no | pending |
 | Bertrand Fabre|  |  | [](https://)  | no | pending |
 | Bohdan Pavlyshenko|  |  | [](https://)  | no | pending |
-| Boris Oreshkin|  |  | [](https://)  | no | pending |
+| Boris Oreshkin| Principal Scientist | Amazon | [https://www.linkedin.com/in/boris-oreshkin-1710061a](https://www.linkedin.com/in/boris-oreshkin-1710061a)  | no | pending |
 | Brett Kennedy|  |  | [](https://)  | no | pending |
 | Brice Fotzo|  |  | [](https://)  | no | pending |
 | Campbell Brown|  |  | [](https://)  | no | pending |
