@@ -298,6 +298,28 @@ It's an opportunity to share best practices, identify common pain points, and co
 
 - **Sustainability:** The governing body (Level 4) is essential for long-term success, ensuring that standards evolve with the field while avoiding fragmentation.
 
+
+## Topics
+
+This is the PROTEINE !
+
+Current, loosely defined topics: *subject to change and reorganization to avoid overlaps and repetitions*
+
+- [Packaging, scope, wrappers, dependencies](https://github.com/injen-jb/LOTTS/wiki/Libraries-Content-and-Scope)
+- Library design, Monoliths,...
+- Naming conventions, Namespaces
+- API design conventions
+- Model semantics, methods
+- Metadata, routing
+- Parameter semantics and representation
+- Hyper-parameters semantics and representation
+- AutoML, Auto Models
+- [Data representation](https://github.com/injen-jb/LOTTS/wiki/Data-representation)
+- Operations, dockerization, industrialization, black-box parametrization
+- Logging
+- Documentation commonalities
+
+
 ## Roadmap
 
 Find a benevolent dictator who will shape this conversation.
