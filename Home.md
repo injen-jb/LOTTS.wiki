@@ -358,7 +358,7 @@ Demonstrate the value of a unified approach with real-world examples or prototyp
 | Name      | Position      | Organization  | Link      |  Contacted |  Status |
 |:----------|-------------|-------------|---------|:--------:|--------:|
 | Adam Garson | Head of Marketing | TDengine | [link](https://https://www.linkedin.com/in/adamgarson/) | no | #na |
-| Aleksander Molak | Author, Consultant - Causal AI for Everyone | University of Oxford - Lespire.io | [link](https://https://www.linkedin.com/in/aleksandermolak/) | no | #na |
+| Aleksander Molak | Author, Consultant - Causal AI for Everyone | University of Oxford - Lespire.io | [link](https://https://www.linkedin.com/in/aleksandermolak/) | yes | pending |
 | Alexander März | Machine Learning Scientist | Adidas | [link](https://https://www.linkedin.com/in/alexander-m%C3%A4rz/) | no | #na |
 | Alexandre Warembourg | Freelance Forecaster | Alexandre Warembourg | [link](https://https://www.linkedin.com/in/alexandre-warembourg/) | yes | participating |
 | Andriy Burkov | Machine Learning Lead | TalentNeuron | [link](https://https://www.linkedin.com/in/andriyburkov/) | no | #na |
@@ -381,7 +381,7 @@ Demonstrate the value of a unified approach with real-world examples or prototyp
 | Darko Matovski | CEO | CausaLens | [link](https://https://www.linkedin.com/in/matovski/) | no | #na |
 | Deborah Bryant | US Policy Director | Open Source Initiative (OSI) | [link](https://https://www.linkedin.com/in/opengovernment/) | no | #na |
 | Diego J. Pedregal | Full Professor of Predictive Analytics | Universidad de Castilla-La Mancha | [link](https://https://www.linkedin.com/in/djpedregal/) | no | #na |
-| Eamonn Keogh | Professor | University of California, Riverside | [link](https://https://www.linkedin.com/in/eamonn-keogh-96ab25143/) | no | #na |
+| Eamonn Keogh | Professor | University of California, Riverside | [link](https://https://www.linkedin.com/in/eamonn-keogh-96ab25143/) | yes | pending |
 | Eric Riddoch | Director of ML Platform | Eric Riddoch | [link](https://https://www.linkedin.com/in/eric-riddoch/) | no | #na |
 | Erić Steve | Co-Founder | Open Source Initiative (OSI) | [link](https://https://www.linkedin.com/in/eri%C4%87-steve-a1678514b/) | no | #na |
 | Felipe Angelim | Senior Data Scientist | Mercado Libre | [link](https://https://www.linkedin.com/in/felipe-angelim/) | no | #na |
@@ -403,7 +403,7 @@ Demonstrate the value of a unified approach with real-world examples or prototyp
 | Ingrida Steponavičė | Research Fellow | Monach University | [link](https://https://users.monash.edu/~ingridas/) | no | #na |
 | Ivan Svetunkov | Statistical Learning for Demand Forecasting | Lancaster University | [link](https://https://www.linkedin.com/in/isvetunkov/) | no | #na |
 | Jack Rodenberg | Machine Learning and Data Science Consultant | Rheem Manufacturing | [link](https://https://www.linkedin.com/in/jrodenberg/) | yes | participating |
-| Jakub Figura | Data Scientist Consultant | Lingaro | [link](https://https://www.linkedin.com/in/jakubfigura/) | no | #na |
+| Jakub Figura | Data Scientist Consultant | Lingaro | [link](https://https://www.linkedin.com/in/jakubfigura/) | yes | pending |
 | Jan Gasthaus | Software Engineer | Meta | [link](https://https://www.linkedin.com/in/jan-gasthaus/) | no | #na |
 | Jan Rathfelder | Senior Data Scientist | VOIDS | [link](https://https://www.linkedin.com/in/jan-rathfelder-14b36010) | no | #na |
 | Jason Brownlee | Founder | Machine Learning Mastery - Super Fast Python | [link](https://https://www.linkedin.com/in/jasonbrownlee/) | no | #na |
@@ -424,7 +424,7 @@ Demonstrate the value of a unified approach with real-world examples or prototyp
 | Leonidas Tsaprounis | Senior Data Scientist | Haleon | [link](https://https://www.linkedin.com/in/leonidas-tsaprounis-302ba882/) | no | #na |
 | Lorenzo Stella | Senior Scientist at | Amazon Web Services | [link](https://https://www.linkedin.com/in/lorenzostella/) | no | #na |
 | Lucas Bertola | Founder & CTO | Agicap | [link](https://https://www.linkedin.com/in/lucas-bertola/) | no | #na |
-| Manu Joseph | Data Scientist | Walmart Global Tech India | [link](https://https://www.linkedin.com/in/manujosephv/) | no | #na |
+| Manu Joseph | Data Scientist | Walmart Global Tech India | [link](https://https://www.linkedin.com/in/manujosephv/) | yes | pending |
 | Marco Cerliani | Data Scientist | A2A | [link](https://https://www.linkedin.com/in/marco-cerliani-b0bba714b/) | no | #na |
 | Marco Gorelli | Senior Software Engineer | Quansight Labs | [link](https://https://www.linkedin.com/in/marcogorelli/) | no | #na |
 | Mark Tenenholtz | VP of Data Science | Predelo | [link](https://https://www.linkedin.com/in/mark-tenenholtz-173a3a122/) | no | #na |
@@ -433,7 +433,7 @@ Demonstrate the value of a unified approach with real-world examples or prototyp
 | Matthieu Boussard | Head of R&D | Craft AI | [link](https://https://www.linkedin.com/in/matthieu-boussard-97817872/) | no | #na |
 | Maurice NDiaye | Founder & CEO | Descartes & Mauss | [link](https://https://www.linkedin.com/in/maurice-ndiaye-543b2721/) | yes | interested |
 | Maxime Esbelin | CEO & Founder | Datalyo | [link](https://https://www.linkedin.com/in/maximeesbelin/) | no | #na |
-| Ményssa Cherifa-Luron | IA School | Coach - Teacher | [link](https://https://www.linkedin.com/in/menyssacherifaluron/) | no | #na |
+| Ményssa Cherifa-Luron | IA School | Coach - Teacher | [link](https://https://www.linkedin.com/in/menyssacherifaluron/) | yes | pending |
 | Michael Freedman | CTO | TimescaleDB | [link](https://https://www.linkedin.com/in/mfreed/) | no | #na |
 | Michele Trovero | Head of Forecasting R&D | SAS | [link](https://https://www.linkedin.com/in/michele-trovero-3b239a7/) | no | #na |
 | Miguel Palencia-Olivar | ML Engineering & Data Engineering | Miguel Palencia-Olivar | [link](https://https://www.linkedin.com/in/mpalenciaolivar/) | no | #na |
@@ -449,11 +449,11 @@ Demonstrate the value of a unified approach with real-world examples or prototyp
 | Pau Labarta Bajo | Freelance | The Real-World ML guy | [link](https://https://www.linkedin.com/in/pau-labarta-bajo-4432074b/) | no | #na |
 | Paul Dix | CTO | InfluxDB | [link](https://https://www.linkedin.com/in/pauldix/) | no | #na |
 | Peter Cotton | Founder | Microprediction | [link](https://https://www.linkedin.com/in/petercotton/) | no | #na |
-| Philip Stubbs | Partner | Atlantic Insight | [link](https://https://www.linkedin.com/in/philipandrewstubbs/) | no | #na |
+| Philip Stubbs | Partner | Atlantic Insight | [link](https://https://www.linkedin.com/in/philipandrewstubbs/) | yes | pending |
 | Pierre Alexandre Pautrat | CTO | Bertvedere | [link](https://https://www.linkedin.com/in/pierrealexandrepautrat/details/experience/) | no | #na |
-| Pierre Baudracco | President | Hub Open Source Systematic | [link](https://https://www.linkedin.com/in/pierre-baudracco-b845a02/) | no | #na |
+| Pierre Baudracco | President | Hub Open Source Systematic | [link](https://https://www.linkedin.com/in/pierre-baudracco-b845a02/) | yes | pending |
 | Puwasala Gamakumara | Research Fellow | Monash University | [link](https://https://puwasala.netlify.app/) | no | #na |
-| Quentin Gallea | Founder | The Causal Mindset | [link](https://https://www.linkedin.com/in/quentin-gallea-phd/) | no | #na |
+| Quentin Gallea | Founder | The Causal Mindset | [link](https://https://www.linkedin.com/in/quentin-gallea-phd/) | yes | pending |
 | Raphaël Hoogvliets | Tech Lead | Raphaël Hoogvliets | [link](https://https://www.linkedin.com/in/hoogvliets/) | no | #na |
 | Ritchie Vink | CEO & Co-Founder | Polars | [link](https://https://www.linkedin.com/in/ritchievink/) | no | #na |
 | Rob J Hyndman | Professor of Statistics | Monash University | [link](https://https://robjhyndman.com/about/) | no | #na |
@@ -487,6 +487,5 @@ Demonstrate the value of a unified approach with real-world examples or prototyp
 | Yann Allioux | AI - Project Lead | EDF R&D | [link](https://https://www.linkedin.com/in/yannallioux/) | no | #na |
 | Yann Lechelle | CEO | :probabl. | [link](https://https://www.linkedin.com/in/ylechelle/) | yes | interested |
 | Ying Fry | Business Manager | International Institute of Forecasters | [link](https://https://www.linkedin.com/in/ying-fry-a34738/) | no | #na |
-
 
 > 🔥 IF YOU FIND YOURSELF HERE AND WANT YOU REMOVED : Contact me @ think@injen.io and I'll remove you from the list immediately.
