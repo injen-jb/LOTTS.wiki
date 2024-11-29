@@ -315,7 +315,7 @@ Current, loosely defined topics: *subject to change and reorganization to avoid 
 - Hyper-parameters semantics and representation
 - AutoML, Auto Models
 - [Data representation](https://github.com/injen-jb/LOTTS/wiki/Data-representation)
-- Operations, dockerization, industrialization, black-box parametrization
+- Operations, dockerization, industrialization, distributed ML Systems, black-box parametrization
 - Logging
 - Documentation commonalities
 
