@@ -18,7 +18,7 @@ Should cover all the flavors of data structures used in Time Series. In particul
 
 The goal is **NOT** to invent a new data format ala .parquet or Arrows.
 
-It is to reason about structures within existing tools, i.e pandas/polars/numpy nd arrays.
+It is to reason about structures within existing tools, i.e pandas/polars/numpy ndarrays.
 
 Should starts with a deep analysis of the existing landscape of data representations in TS libs, some of which have their hown &laquo; data containers &raquo; :
 
