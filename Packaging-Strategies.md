@@ -73,9 +73,14 @@ We feel wrapping external libraries is not the way to go.
 
 Large libraries sometimes provide additional tools for data pre-processing, post-processing, and visualization.
 
-Most often practitioners
+Most often practitioners don't need them, but have no choice than to install them...
 
+*Elaborate, give examples, discuss pain points*
 
+#### Recommendation
+
+- **Don't embed additional tools with the default install** : We favor lightweight libraries that provide core functionalities.
+- **Additional tools should be optional install** : `pip install superTS['visualization']`, `pip install superTS['preprocessing']`, etc...
 
 
 ***
