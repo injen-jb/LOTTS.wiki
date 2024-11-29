@@ -1,4 +1,4 @@
-## Libraries content and scope
+## Packaging Strategies
 
 Time Series libraries often packs many models in order to provide a wide range of capabilities.
 
