@@ -335,132 +335,136 @@ Demonstrate the value of a unified approach with real-world examples or prototyp
 
 | Name      | Position      | Organization  | Link      |  Contacted |  Status |
 |:----------|-------------|-------------|---------|:--------:|--------:|
-| Adam Garson | Head of Marketing | TDengine | [link](https://https://www.linkedin.com/in/adamgarson/)  | no |  #na |
-| Aleksander Molak | Author, Consultant - Causal AI for Everyone | University of Oxford - Lespire.io | [link](https://https://www.linkedin.com/in/aleksandermolak/)  | no |  #na |
-| Alexander März | Machine Learning Scientist | Adidas | [link](https://https://www.linkedin.com/in/alexander-m%C3%A4rz/)  | no |  #na |
-| Alexandre Warembourg | Freelance Forecaster | Alexandre Warembourg | [link](https://https://www.linkedin.com/in/alexandre-warembourg/)  | yes | participating |
-| Andriy Burkov | Machine Learning Lead | TalentNeuron | [link](https://https://www.linkedin.com/in/andriyburkov/)  | no |  #na |
-| Anna Simoni | Senior researcher | CNRS  | [link](https://https://sites.google.com/view/simonianna/home)  | no |  #na |
-| Benedikt Heidrich | Data Scientist | Mercedes Benz - SKTime | [link](https://https://www.linkedin.com/in/benedikt-heidrich/)  | no |  #na |
-| Benjamin Dubreu | Freelance DataExpert | data-upskilling | [link](https://https://www.linkedin.com/in/benjamin-dubreu-data/)  | no |  #na |
-| Bertrand Fabre | Data Engineer Freelance | Bertrand Fabre | [link](https://https://www.linkedin.com/in/bertrandfabre/)  | no |  #na |
-| Bin Jiang | Senior Manager | Commonwealth Bank | [link](https://https://www.linkedin.com/in/bin-jiang-44918b28/)  | no |  #na |
-| Bohdan Pavlyshenko | Senior Data Scientist | Base Operations | [link](https://https://www.linkedin.com/in/bpavlyshenko/)  | no |  #na |
-| Boris Oreshkin | Principal Scientist | Amazon | [link](https://https://www.linkedin.com/in/boris-oreshkin-1710061a/)  | no |  #na |
-| Brett Kennedy | Data Scientist - Book Author | Hogan88 | [link](https://https://www.linkedin.com/in/wbkenn/)  | no |  #na |
-| Brice Fotzo | Tech Lead | HephIA | [link](https://https://www.linkedin.com/in/bricefotzo/)  | yes | interested |
-| Campbell Brown | CEO | PredictHQ | [link](https://https://www.linkedin.com/in/campbellbrown/)  | no |  #na |
-| Caner Türkmen | Senior Applied Scientist | Amazon Web Services | [link](https://https://www.linkedin.com/in/acturkmen/)  | no |  #na |
-| Carl McBride Ellis | Predictive analyst | SMLC Scientific Machine Learning Consulting | [link](https://https://www.linkedin.com/in/carl-mcbride-ellis/)  | no |  #na |
-| Christoph Bergmeir | Professor | Universidad de Granada | [link](https://https://www.linkedin.com/in/christoph-bergmeir-00711a14/)  | no |  #na |
-| Damien Chambon | Founder | Atelier Data | [link](https://https://www.linkedin.com/in/damien-chambon/)  | yes |  #na |
-| Daniel Sebag | Group Head of AI & Machine Learning | Sopra Steria Next | [link](https://https://www.linkedin.com/in/michel-sebag-677b1b7/)  | yes |  #na |
-| Darko Matovski | CEO | CausaLens | [link](https://https://www.linkedin.com/in/matovski/)  | no |  #na |
-| Deborah Bryant | US Policy Director | Open Source Initiative (OSI) | [link](https://https://www.linkedin.com/in/opengovernment/)  | no |  #na |
-| Diego J. Pedregal | Full Professor of Predictive Analytics | Universidad de Castilla-La Mancha | [link](https://https://www.linkedin.com/in/djpedregal/)  | no |  #na |
-| Eamonn Keogh | Professor | University of California, Riverside | [link](https://https://www.linkedin.com/in/eamonn-keogh-96ab25143/)  | no |  #na |
-| Eric Riddoch | Director of ML Platform | Eric Riddoch | [link](https://https://www.linkedin.com/in/eric-riddoch/)  | no |  #na |
-| Erić Steve | Co-Founder | Open Source Initiative (OSI) | [link](https://https://www.linkedin.com/in/eri%C4%87-steve-a1678514b/)  | no |  #na |
-| Felipe Angelim | Senior Data Scientist | Mercado Libre | [link](https://https://www.linkedin.com/in/felipe-angelim/)  | no |  #na |
-| Florence Blazy | Open Source Hub Coordinator | Systematic Paris-Region | [link](https://https://www.linkedin.com/in/florence-blazy-9b796486/)  | no |  #na |
-| Franck Carassus | Co-Founder | OpenDataSoft | [link](https://https://www.linkedin.com/in/franck-carassus/)  | no |  #na |
-| François Goupil | COO | :probabl. - scikit-learn | [link](https://https://www.linkedin.com/in/fran%C3%A7ois-goupil/)  | no |  #na |
-| Gabriela de Queiroz | Director of AI | Microsoft | [link](https://https://www.linkedin.com/in/gabrieladequeiroz/)  | no |  #na |
-| Gaël Blondelle | Board Member | Open Source Initiative (OSI) | [link](https://https://www.linkedin.com/in/gblondelle/)  | no |  #na |
-| Gael Penessot | Data Analytics & AI | Freelance | [link](https://https://www.linkedin.com/in/gael-penessot)  | no |  #na |
-| Gael Varoquaux | Researcher - Founder | INRIA - :probabl. - scikit-learn | [link](https://https://www.linkedin.com/in/gael-varoquaux-a8391411/)  | no |  #na |
-| Gary Deng | Senior Data Analytics Advisor | Prospera | [link](https://https://www.linkedin.com/in/gary-minfeng-deng/)  | no |  #na |
-| Geoffrey Négiar | Founder - CEO | The Forecasting Company | [link](https://https://www.linkedin.com/in/geoffrey-negiar/)  | no |  #na |
-| George Athanasopoulos | Associate Professor | Monash University - President, International Institute of Forecasters | [link](https://https://research.monash.edu/en/persons/george-athanasopoulos)  | no |  #na |
-| Guillaume Lacronique | Digital Analytics Manager | BNP Paribas | [link](https://https://www.linkedin.com/in/guillaume-lacronique-475b22/)  | no |  #na |
-| Guillaume Lemaitre | Open-source engineer |  :probabl. | [link](https://https://www.linkedin.com/in/guillaume-lemaitre-b9404939/)  | no |  #na |
-| Guillaume Saupin | CTO | Verteego | [link](https://https://www.linkedin.com/in/guillaume-saupin-5802aa31/)  | no |  #na |
-| Hadi Kutabi | Research Assistant in AI and Optimization | Karlsruhe Institute of Technology | [link](https://https://www.linkedin.com/in/hadi-kutabi-a44102193/)  | no |  #na |
-| Iana Iatsun | Artificial Intelligence Specialist | Banque de France | [link](https://https://www.linkedin.com/in/iaiatsun/)  | no |  #na |
-| Ingrida Steponavičė | Research Fellow | Monach University | [link](https://https://users.monash.edu/~ingridas/)  | no |  #na |
-| Ivan Svetunkov | Statistical Learning for Demand Forecasting | Lancaster University | [link](https://https://www.linkedin.com/in/isvetunkov/)  | no |  #na |
-| Jack Rodenberg | Machine Learning and Data Science Consultant | Rheem Manufacturing | [link](https://https://www.linkedin.com/in/jrodenberg/)  | yes | participating |
-| Jakub Figura | Data Scientist Consultant | Lingaro | [link](https://https://www.linkedin.com/in/jakubfigura/)  | no |  #na |
-| Jan Gasthaus | Software Engineer | Meta | [link](https://https://www.linkedin.com/in/jan-gasthaus/)  | no |  #na |
-| Jan Rathfelder | Senior Data Scientist | VOIDS | [link](https://https://www.linkedin.com/in/jan-rathfelder-14b36010)  | no |  #na |
-| Jason Brownlee | Founder |  Super Fast Python - Machine Learning Mastery | [link](https://https://www.linkedin.com/in/jasonbrownlee/)  | no |  #na |
-| Jean-Baptiste Foncin | ML Engineer | BNP Cardif | [link](https://https://www.linkedin.com/in/jean-baptiste-f-77014b21/)  | yes | participating |
-| Jean-Séverin Lair | Director Of Information Systems | Insee | [link](https://https://www.linkedin.com/in/jeanseverinlair/)  | no |  #na |
-| Jeff Tao | CEO | TDengine | [link](https://https://www.linkedin.com/in/jhtao/)  | no |  #na |
-| Jeffrey Tackes | Global Head of Forecasting, Principal Data Scientist | Kraft Heinz | [link](https://https://www.linkedin.com/in/jeffreytackes/)  | no |  #na |
-| Juan Camilo Orduz | Principal Data Scientist | PyMC Labs | [link](https://https://www.linkedin.com/in/juanitorduz/)  | no |  #na |
-| Julien Borrel | CEO | injen.io | [link](https://https://www.linkedin.com/in/injenio/)  | yes | participating |
-| Karim Khatib | Supply Chain Consultant | EyeOn | [link](https://https://www.linkedin.com/in/karim-khatib/)  | no |  #na |
-| Karim Tadjeddine | Co-Founder and Senior Advisor | Partech Impact Fund | [link](https://https://www.linkedin.com/in/karimtadjeddine)  | yes |  #na |
-| Kishan Manani | Machine learning and data science consultant | Gucci | [link](https://https://www.linkedin.com/in/kishanmanani/)  | no |  #na |
-| Konrad Banachewicz | Principal Data Scientist | IKEA AI Lab | [link](https://https://www.linkedin.com/in/konrad-banachewicz/)  | no |  #na |
-| Laurent Ferrara | Professor of International Economics | SKEMA Centre for Global Risks | [link](https://https://www.linkedin.com/in/laurent-ferrara-963b1812/)  | no |  #na |
-| Léo Bourrel | CEO | IALab | [link](https://https://www.linkedin.com/in/leobourrel/)  | yes |  #na |
-| Léon Jouet | Data Scientist | McKinsey & Company | [link](https://https://www.linkedin.com/in/l%C3%A9on-jouet-85387415b/)  | no |  #na |
-| Leonidas Tsaprounis | Senior Data Scientist | Haleon | [link](https://https://www.linkedin.com/in/leonidas-tsaprounis-302ba882/)  | no |  #na |
-| Lorenzo Stella | Senior Scientist at  | Amazon Web Services | [link](https://https://www.linkedin.com/in/lorenzostella/)  | no |  #na |
-| Lucas Bertola | Founder & CTO | Agicap | [link](https://https://www.linkedin.com/in/lucas-bertola/)  | no |  #na |
-| Manu Joseph | Data Scientist  | Walmart Global Tech India | [link](https://https://www.linkedin.com/in/manujosephv/)  | no |  #na |
-| Marco Cerliani | Data Scientist | A2A | [link](https://https://www.linkedin.com/in/marco-cerliani-b0bba714b/)  | no |  #na |
-| Marco Gorelli | Senior Software Engineer | Quansight Labs | [link](https://https://www.linkedin.com/in/marcogorelli/)  | no |  #na |
-| Mark Tenenholtz | VP of Data Science | Predelo | [link](https://https://www.linkedin.com/in/mark-tenenholtz-173a3a122/)  | no |  #na |
-| Martin Mihelich | Professor, AI Researcher | Descartes & Mauss | [link](https://https://www.linkedin.com/in/martin-mihelich-3b422486/)  | yes | interested |
-| Matt Dancho | Founder | Business Science | [link](https://https://www.linkedin.com/in/mattdancho/)  | no |  #na |
-| Matthieu Boussard | Head of R&D | Craft AI | [link](https://https://www.linkedin.com/in/matthieu-boussard-97817872/)  | no |  #na |
-| Maurice NDiaye | Founder & CEO | Descartes & Mauss | [link](https://https://www.linkedin.com/in/maurice-ndiaye-543b2721/)  | yes | interested |
-| Ményssa Cherifa-Luron | IA School | Coach - Teacher | [link](https://https://www.linkedin.com/in/menyssacherifaluron/)  | no |  #na |
-| Michael Freedman | CTO | TimescaleDB | [link](https://https://www.linkedin.com/in/mfreed/)  | no |  #na |
-| Michele Trovero | Head of Forecasting R&D | SAS | [link](https://https://www.linkedin.com/in/michele-trovero-3b239a7/)  | no |  #na |
-| Miguel Palencia-Olivar | ML Engineering & Data Engineering | Miguel Palencia-Olivar | [link](https://https://www.linkedin.com/in/mpalenciaolivar/)  | no |  #na |
-| Mohamed Alani | Data Scientist | Freelance | [link](https://https://www.linkedin.com/in/mohamedalani1/)  | no |  #na |
-| Morgan Gautherot | Data Scientist -Youtuber | Freelance - AIForYou | [link](https://https://www.linkedin.com/in/morgan-gautherot-phd-05a227108/)  | no |  #na |
-| Nick Golding | Professor | Greta R | [link](https://https://www.thekids.org.au/contact-us/our-people/g/nick-golding/)  | no |  #na |
-| Nick Tierney | Research software engineer | Greta R | [link](https://https://www.njtierney.com/about/)  | no |  #na |
-| Nick Vidal | Head of Community | Open Source Initiative (OSI) | [link](https://https://www.linkedin.com/in/nickvidal/)  | no |  #na |
-| Nicolas Vandeput | CEO & Founder | SupChains | [link](https://https://www.linkedin.com/in/vandeputnicolas/)  | no |  #na |
-| Niels Bantilan | Chief ML Engineer | Union.ai - Pandas | [link](https://https://www.linkedin.com/in/nbantilan/)  | no |  #na |
-| Olivier Grisel | Machine Learning Engineer | :probabl. | [link](https://https://www.linkedin.com/in/oliviergrisel/)  | no |  #na |
-| Pascal Mignon | Data Scientist | QuantumBlack | [link](https://https://www.linkedin.com/in/pascalmignon/)  | no |  #na |
-| Pau Labarta Bajo | Freelance | The Real-World ML guy | [link](https://https://www.linkedin.com/in/pau-labarta-bajo-4432074b/)  | no |  #na |
-| Paul Dix | CTO | InfluxDB | [link](https://https://www.linkedin.com/in/pauldix/)  | no |  #na |
-| Peter Cotton | Founder | Microprediction | [link](https://https://www.linkedin.com/in/petercotton/)  | no |  #na |
-| Philip Stubbs | Partner | Atlantic Insight | [link](https://https://www.linkedin.com/in/philipandrewstubbs/)  | no |  #na |
-| Pierre Alexandre Pautrat | CTO | Bertvedere | [link](https://https://www.linkedin.com/in/pierrealexandrepautrat/details/experience/)  | no |  #na |
-| Pierre Baudracco | President | Hub Open Source Systematic | [link](https://https://www.linkedin.com/in/pierre-baudracco-b845a02/)  | no |  #na |
-| Puwasala Gamakumara | Research Fellow | Monash University | [link](https://https://puwasala.netlify.app/)  | no |  #na |
-| Quentin Gallea | Founder | The Causal Mindset | [link](https://https://www.linkedin.com/in/quentin-gallea-phd/)  | no |  #na |
-| Ritchie Vink | CEO & Co-Founder | Polars | [link](https://https://www.linkedin.com/in/ritchievink/)  | no |  #na |
-| Rob J Hyndman | Professor of Statistics | Monash University | [link](https://https://robjhyndman.com/about/)  | no |  #na |
-| Robert Fildes | Distinguished Professor | Lancaster University | [link](https://https://www.linkedin.com/in/robert-fildes-9b70181/)  | no |  #na |
-| Sankalp Gilda | Machine Learning Engineer | Stealth | [link](https://https://www.linkedin.com/in/sankalp-gilda/)  | no |  #na |
-| Santiago Valdarrama | Founder | Tideily | [link](https://https://www.linkedin.com/in/svpino/)  | no |  #na |
-| Santiago Viquez | Machine Learning Developer Advocate | NannyML | [link](https://https://www.linkedin.com/in/santiagoviquez/)  | no |  #na |
-| Santona Tuli | Head of Data | Upsolver | [link](https://https://www.linkedin.com/in/santona-tuli/)  | no |  #na |
-| Sean M. Law | Principal Data Scientist | Charles Schwab - Stumpy | [link](https://https://www.linkedin.com/in/seanmylaw/)  | no |  #na |
-| Selma Souihel | P16 Project Head | INRIA - P16 Project | [link](https://https://www.linkedin.com/in/selma-souihel-phd-b33a151a5/)  | no |  #na |
-| Sevvandi Kandanaarachchi | Senior Research Scientist Kandanaarachchi | CSIRO | [link](https://https://sevvandi.netlify.app/)  | no |  #na |
-| Shu Fan | Senior Research Fellow | Monash University | [link](https://https://users.monash.edu.au/~shufan/)  | no |  #na |
-| Simon Müller | CEO, Co-Founder | Data Zoo GmbH | [link](https://https://www.linkedin.com/in/simon-m%C3%BCller/)  | no |  #na |
-| Simon Phipps | Standards & Policy Director | Open Source Initiative (OSI) | [link](https://https://www.linkedin.com/in/webmink/)  | no |  #na |
-| Sławek Smyl | Distinguished Data Scientist | Walmart | [link](https://https://www.linkedin.com/in/s%C5%82awek-smyl-b40b325/)  | no |  #na |
-| Soledad Galli | Data scientist | Train In Data - Feature-engine | [link](https://https://www.linkedin.com/in/soledad-galli/)  | yes |  #na |
-| Solene Lancrenon | AI Engineer | Helsing | [link](https://https://www.linkedin.com/in/solene-lancrenon/)  | no |  #na |
-| Sophie Viger | Managing Director | École 42 | [link](https://https://www.linkedin.com/in/sophie-viger-bbb5388/)  | no |  #na |
-| Spyros Makridakis | Professor | University of Nicosia - INSEAD | [link](https://https://www.linkedin.com/in/spyros-makridakis-b2ba5a52/)  | no |  #na |
-| Stefano Maffulli | Executive Director | Open Source Initiative (OSI) | [link](https://https://www.linkedin.com/in/maffulli/)  | no |  #na |
-| Syed Afroz | Kaggle Grandmaster | Freelance | [link](https://https://www.linkedin.com/in/syed-afroz-70939914/)  | no |  #na |
-| Sylvain Mousset | Chief Of Innovation | ANSSI | [link](https://https://www.linkedin.com/in/sylvain-mousset/)  | no |  #na |
-| Thierry Carrez | Open source strategist, General Manager | OpenInfra Foundation | [link](https://https://www.linkedin.com/in/thierry-carrez-652662a/)  | no |  #na |
-| Thierry Moudiki | Senior Data scientist | techtonique.net | [link](https://https://www.linkedin.com/in/thierry-moudiki/)  | yes | interested |
-| Thomas P | VP of Engineering | Agicap | [link](https://https://www.linkedin.com/in/thomas-p-0664769/)  | no |  #na |
-| Tim Januschowski | Director of Engineering | Databricks | [link](https://https://www.linkedin.com/in/tim-januschowski/)  | no |  #na |
-| Tyler Blume | Data Scientist Manager | Newell Brands | [link](https://https://www.linkedin.com/in/tyler-blume/)  | no |  #na |
-| Valérian de Thézan de Gaussan | Data Architect | Valérian Engineering | [link](https://https://www.linkedin.com/in/valerian-de-thezan-de-gaussan/)  | yes | participating |
-| Van Ravoajanahary | Transvers Project Manager | Crédit Agricole CIB | [link](https://https://www.linkedin.com/in/van-ravoajanahary-557ab133/)  | no |  #na |
-| Wojtek Kuberski | Co-Founder & CTO | NannyML | [link](https://https://www.linkedin.com/in/wojtek-kuberski/)  | no |  #na |
-| Yann Allioux | AI - Project Lead | EDF R&D | [link](https://https://www.linkedin.com/in/yannallioux/)  | no |  #na |
-| Yann Lechelle | CEO | :probabl. | [link](https://https://www.linkedin.com/in/ylechelle/)  | yes | interested |
-| Ying Fry | Business Manager | International Institute of Forecasters | [link](https://https://www.linkedin.com/in/ying-fry-a34738/)  | no |  #na |
+| Adam Garson | Head of Marketing | TDengine | [link](https://https://www.linkedin.com/in/adamgarson/) | no | #na |
+| Aleksander Molak | Author, Consultant - Causal AI for Everyone | University of Oxford - Lespire.io | [link](https://https://www.linkedin.com/in/aleksandermolak/) | no | #na |
+| Alexander März | Machine Learning Scientist | Adidas | [link](https://https://www.linkedin.com/in/alexander-m%C3%A4rz/) | no | #na |
+| Alexandre Warembourg | Freelance Forecaster | Alexandre Warembourg | [link](https://https://www.linkedin.com/in/alexandre-warembourg/) | yes | participating |
+| Andriy Burkov | Machine Learning Lead | TalentNeuron | [link](https://https://www.linkedin.com/in/andriyburkov/) | no | #na |
+| Anna Simoni | Senior researcher | CNRS | [link](https://https://sites.google.com/view/simonianna/home) | no | #na |
+| Armand Ruiz | Vice President of Product Management | IBM - AI Platform | [link](https://https://www.linkedin.com/in/armand-ruiz/) | no | #na |
+| Benedikt Heidrich | Data Scientist | Mercedes Benz - SKTime | [link](https://https://www.linkedin.com/in/benedikt-heidrich/) | no | #na |
+| Benjamin Dubreu | Freelance DataExpert | data-upskilling | [link](https://https://www.linkedin.com/in/benjamin-dubreu-data/) | no | #na |
+| Bertrand Fabre | Data Engineer Freelance | Bertrand Fabre | [link](https://https://www.linkedin.com/in/bertrandfabre/) | no | #na |
+| Bin Jiang | Senior Manager | Commonwealth Bank | [link](https://https://www.linkedin.com/in/bin-jiang-44918b28/) | no | #na |
+| Bohdan Pavlyshenko | Senior Data Scientist | Base Operations | [link](https://https://www.linkedin.com/in/bpavlyshenko/) | no | #na |
+| Boris Oreshkin | Principal Scientist | Amazon | [link](https://https://www.linkedin.com/in/boris-oreshkin-1710061a/) | no | #na |
+| Brett Kennedy | Data Scientist - Book Author | Hogan88 | [link](https://https://www.linkedin.com/in/wbkenn/) | no | #na |
+| Brice Fotzo | Tech Lead | HephIA | [link](https://https://www.linkedin.com/in/bricefotzo/) | yes | interested |
+| Campbell Brown | CEO | PredictHQ | [link](https://https://www.linkedin.com/in/campbellbrown/) | no | #na |
+| Caner Türkmen | Senior Applied Scientist | Amazon Web Services | [link](https://https://www.linkedin.com/in/acturkmen/) | no | #na |
+| Carl McBride Ellis | Predictive analyst | SMLC Scientific Machine Learning Consulting | [link](https://https://www.linkedin.com/in/carl-mcbride-ellis/) | yes | interested |
+| Christoph Bergmeir | Professor | Universidad de Granada | [link](https://https://www.linkedin.com/in/christoph-bergmeir-00711a14/) | no | #na |
+| Damien Chambon | Founder | Atelier Data | [link](https://https://www.linkedin.com/in/damien-chambon/) | yes | pending |
+| Daniel Sebag | Group Head of AI & Machine Learning | Sopra Steria Next | [link](https://https://www.linkedin.com/in/michel-sebag-677b1b7/) | yes | pending |
+| Darko Matovski | CEO | CausaLens | [link](https://https://www.linkedin.com/in/matovski/) | no | #na |
+| Deborah Bryant | US Policy Director | Open Source Initiative (OSI) | [link](https://https://www.linkedin.com/in/opengovernment/) | no | #na |
+| Diego J. Pedregal | Full Professor of Predictive Analytics | Universidad de Castilla-La Mancha | [link](https://https://www.linkedin.com/in/djpedregal/) | no | #na |
+| Eamonn Keogh | Professor | University of California, Riverside | [link](https://https://www.linkedin.com/in/eamonn-keogh-96ab25143/) | no | #na |
+| Eric Riddoch | Director of ML Platform | Eric Riddoch | [link](https://https://www.linkedin.com/in/eric-riddoch/) | no | #na |
+| Erić Steve | Co-Founder | Open Source Initiative (OSI) | [link](https://https://www.linkedin.com/in/eri%C4%87-steve-a1678514b/) | no | #na |
+| Felipe Angelim | Senior Data Scientist | Mercado Libre | [link](https://https://www.linkedin.com/in/felipe-angelim/) | no | #na |
+| Florence Blazy | Open Source Hub Coordinator | Systematic Paris-Region | [link](https://https://www.linkedin.com/in/florence-blazy-9b796486/) | no | #na |
+| Franck Carassus | Co-Founder | OpenDataSoft | [link](https://https://www.linkedin.com/in/franck-carassus/) | no | #na |
+| François Goupil | COO | :probabl. - scikit-learn | [link](https://https://www.linkedin.com/in/fran%C3%A7ois-goupil/) | no | #na |
+| Gabriela de Queiroz | Director of AI | Microsoft | [link](https://https://www.linkedin.com/in/gabrieladequeiroz/) | no | #na |
+| Gaël Blondelle | Board Member | Open Source Initiative (OSI) | [link](https://https://www.linkedin.com/in/gblondelle/) | no | #na |
+| Gael Penessot | Data Analytics & AI | Freelance | [link](https://https://www.linkedin.com/in/gael-penessot) | no | #na |
+| Gael Varoquaux | Researcher - Founder | INRIA - :probabl. - scikit-learn | [link](https://https://www.linkedin.com/in/gael-varoquaux-a8391411/) | no | #na |
+| Gary Deng | Senior Data Analytics Advisor | Prospera | [link](https://https://www.linkedin.com/in/gary-minfeng-deng/) | no | #na |
+| Geoffrey Négiar | Founder - CEO | The Forecasting Company | [link](https://https://www.linkedin.com/in/geoffrey-negiar/) | no | #na |
+| George Athanasopoulos | Associate Professor | Monash University - President, International Institute of Forecasters | [link](https://https://research.monash.edu/en/persons/george-athanasopoulos) | no | #na |
+| Guillaume Lacronique | Digital Analytics Manager | BNP Paribas | [link](https://https://www.linkedin.com/in/guillaume-lacronique-475b22/) | no | #na |
+| Guillaume Lemaitre | Open-source engineer | :probabl. | [link](https://https://www.linkedin.com/in/guillaume-lemaitre-b9404939/) | no | #na |
+| Guillaume Saupin | CTO | Verteego | [link](https://https://www.linkedin.com/in/guillaume-saupin-5802aa31/) | no | #na |
+| Hadi Kutabi | Research Assistant in AI and Optimization | Karlsruhe Institute of Technology | [link](https://https://www.linkedin.com/in/hadi-kutabi-a44102193/) | no | #na |
+| Iana Iatsun | Artificial Intelligence Specialist | Banque de France | [link](https://https://www.linkedin.com/in/iaiatsun/) | no | #na |
+| Ingrida Steponavičė | Research Fellow | Monach University | [link](https://https://users.monash.edu/~ingridas/) | no | #na |
+| Ivan Svetunkov | Statistical Learning for Demand Forecasting | Lancaster University | [link](https://https://www.linkedin.com/in/isvetunkov/) | no | #na |
+| Jack Rodenberg | Machine Learning and Data Science Consultant | Rheem Manufacturing | [link](https://https://www.linkedin.com/in/jrodenberg/) | yes | participating |
+| Jakub Figura | Data Scientist Consultant | Lingaro | [link](https://https://www.linkedin.com/in/jakubfigura/) | no | #na |
+| Jan Gasthaus | Software Engineer | Meta | [link](https://https://www.linkedin.com/in/jan-gasthaus/) | no | #na |
+| Jan Rathfelder | Senior Data Scientist | VOIDS | [link](https://https://www.linkedin.com/in/jan-rathfelder-14b36010) | no | #na |
+| Jason Brownlee | Founder | Machine Learning Mastery - Super Fast Python | [link](https://https://www.linkedin.com/in/jasonbrownlee/) | no | #na |
+| Jean-Baptiste Foncin | ML Engineer | BNP Cardif | [link](https://https://www.linkedin.com/in/jean-baptiste-f-77014b21/) | yes | participating |
+| Jean-Luc Laurent | AI Specialist | Google | [link](https://https://www.linkedin.com/in/jeanluclaurent1/) | no | #na |
+| Jean-Séverin Lair | Director Of Information Systems | Insee | [link](https://https://www.linkedin.com/in/jeanseverinlair/) | no | #na |
+| Jeff Tao | CEO | TDengine | [link](https://https://www.linkedin.com/in/jhtao/) | no | #na |
+| Jeffrey Tackes | Global Head of Forecasting, Principal Data Scientist | Kraft Heinz | [link](https://https://www.linkedin.com/in/jeffreytackes/) | no | #na |
+| Juan Camilo Orduz | Principal Data Scientist | PyMC Labs | [link](https://https://www.linkedin.com/in/juanitorduz/) | no | #na |
+| Julien Borrel | CEO | injen.io | [link](https://https://www.linkedin.com/in/injenio/) | yes | participating |
+| Karim Khatib | Supply Chain Consultant | EyeOn | [link](https://https://www.linkedin.com/in/karim-khatib/) | no | #na |
+| Karim Tadjeddine | Co-Founder and Senior Advisor | Partech Impact Fund | [link](https://https://www.linkedin.com/in/karimtadjeddine) | yes | pending |
+| Kishan Manani | Machine learning and data science consultant | Gucci | [link](https://https://www.linkedin.com/in/kishanmanani/) | no | #na |
+| Konrad Banachewicz | Principal Data Scientist | IKEA AI Lab | [link](https://https://www.linkedin.com/in/konrad-banachewicz/) | no | #na |
+| Laurent Ferrara | Professor of International Economics | SKEMA Centre for Global Risks | [link](https://https://www.linkedin.com/in/laurent-ferrara-963b1812/) | no | #na |
+| Léo Bourrel | CEO | IALab | [link](https://https://www.linkedin.com/in/leobourrel/) | yes | pending |
+| Léon Jouet | Data Scientist | McKinsey & Company | [link](https://https://www.linkedin.com/in/l%C3%A9on-jouet-85387415b/) | no | #na |
+| Leonidas Tsaprounis | Senior Data Scientist | Haleon | [link](https://https://www.linkedin.com/in/leonidas-tsaprounis-302ba882/) | no | #na |
+| Lorenzo Stella | Senior Scientist at | Amazon Web Services | [link](https://https://www.linkedin.com/in/lorenzostella/) | no | #na |
+| Lucas Bertola | Founder & CTO | Agicap | [link](https://https://www.linkedin.com/in/lucas-bertola/) | no | #na |
+| Manu Joseph | Data Scientist | Walmart Global Tech India | [link](https://https://www.linkedin.com/in/manujosephv/) | no | #na |
+| Marco Cerliani | Data Scientist | A2A | [link](https://https://www.linkedin.com/in/marco-cerliani-b0bba714b/) | no | #na |
+| Marco Gorelli | Senior Software Engineer | Quansight Labs | [link](https://https://www.linkedin.com/in/marcogorelli/) | no | #na |
+| Mark Tenenholtz | VP of Data Science | Predelo | [link](https://https://www.linkedin.com/in/mark-tenenholtz-173a3a122/) | no | #na |
+| Martin Mihelich | Professor, AI Researcher | Descartes & Mauss | [link](https://https://www.linkedin.com/in/martin-mihelich-3b422486/) | yes | interested |
+| Matt Dancho | Founder | Business Science | [link](https://https://www.linkedin.com/in/mattdancho/) | no | #na |
+| Matthieu Boussard | Head of R&D | Craft AI | [link](https://https://www.linkedin.com/in/matthieu-boussard-97817872/) | no | #na |
+| Maurice NDiaye | Founder & CEO | Descartes & Mauss | [link](https://https://www.linkedin.com/in/maurice-ndiaye-543b2721/) | yes | interested |
+| Maxime Esbelin | CEO & Founder | Datalyo | [link](https://https://www.linkedin.com/in/maximeesbelin/) | no | #na |
+| Ményssa Cherifa-Luron | IA School | Coach - Teacher | [link](https://https://www.linkedin.com/in/menyssacherifaluron/) | no | #na |
+| Michael Freedman | CTO | TimescaleDB | [link](https://https://www.linkedin.com/in/mfreed/) | no | #na |
+| Michele Trovero | Head of Forecasting R&D | SAS | [link](https://https://www.linkedin.com/in/michele-trovero-3b239a7/) | no | #na |
+| Miguel Palencia-Olivar | ML Engineering & Data Engineering | Miguel Palencia-Olivar | [link](https://https://www.linkedin.com/in/mpalenciaolivar/) | no | #na |
+| Mohamed Alani | Data Scientist | Freelance | [link](https://https://www.linkedin.com/in/mohamedalani1/) | no | #na |
+| Morgan Gautherot | Data Scientist -Youtuber | Freelance - AIForYou | [link](https://https://www.linkedin.com/in/morgan-gautherot-phd-05a227108/) | no | #na |
+| Nick Golding | Professor | Greta R | [link](https://https://www.thekids.org.au/contact-us/our-people/g/nick-golding/) | no | #na |
+| Nick Tierney | Research software engineer | Greta R | [link](https://https://www.njtierney.com/about/) | no | #na |
+| Nick Vidal | Head of Community | Open Source Initiative (OSI) | [link](https://https://www.linkedin.com/in/nickvidal/) | no | #na |
+| Nicolas Vandeput | CEO & Founder | SupChains | [link](https://https://www.linkedin.com/in/vandeputnicolas/) | no | #na |
+| Niels Bantilan | Chief ML Engineer | Union.ai - Pandas | [link](https://https://www.linkedin.com/in/nbantilan/) | no | #na |
+| Olivier Grisel | Machine Learning Engineer | :probabl. | [link](https://https://www.linkedin.com/in/oliviergrisel/) | no | #na |
+| Pascal Mignon | Data Scientist | QuantumBlack | [link](https://https://www.linkedin.com/in/pascalmignon/) | no | #na |
+| Pau Labarta Bajo | Freelance | The Real-World ML guy | [link](https://https://www.linkedin.com/in/pau-labarta-bajo-4432074b/) | no | #na |
+| Paul Dix | CTO | InfluxDB | [link](https://https://www.linkedin.com/in/pauldix/) | no | #na |
+| Peter Cotton | Founder | Microprediction | [link](https://https://www.linkedin.com/in/petercotton/) | no | #na |
+| Philip Stubbs | Partner | Atlantic Insight | [link](https://https://www.linkedin.com/in/philipandrewstubbs/) | no | #na |
+| Pierre Alexandre Pautrat | CTO | Bertvedere | [link](https://https://www.linkedin.com/in/pierrealexandrepautrat/details/experience/) | no | #na |
+| Pierre Baudracco | President | Hub Open Source Systematic | [link](https://https://www.linkedin.com/in/pierre-baudracco-b845a02/) | no | #na |
+| Puwasala Gamakumara | Research Fellow | Monash University | [link](https://https://puwasala.netlify.app/) | no | #na |
+| Quentin Gallea | Founder | The Causal Mindset | [link](https://https://www.linkedin.com/in/quentin-gallea-phd/) | no | #na |
+| Raphaël Hoogvliets | Tech Lead | Raphaël Hoogvliets | [link](https://https://www.linkedin.com/in/hoogvliets/) | no | #na |
+| Ritchie Vink | CEO & Co-Founder | Polars | [link](https://https://www.linkedin.com/in/ritchievink/) | no | #na |
+| Rob J Hyndman | Professor of Statistics | Monash University | [link](https://https://robjhyndman.com/about/) | no | #na |
+| Robert Fildes | Distinguished Professor | Lancaster University | [link](https://https://www.linkedin.com/in/robert-fildes-9b70181/) | no | #na |
+| Sankalp Gilda | Machine Learning Engineer | Stealth | [link](https://https://www.linkedin.com/in/sankalp-gilda/) | no | #na |
+| Santiago Valdarrama | Founder | Tideily | [link](https://https://www.linkedin.com/in/svpino/) | no | #na |
+| Santiago Viquez | Machine Learning Developer Advocate | NannyML | [link](https://https://www.linkedin.com/in/santiagoviquez/) | no | #na |
+| Santona Tuli | Head of Data | Upsolver | [link](https://https://www.linkedin.com/in/santona-tuli/) | no | #na |
+| Sean M. Law | Principal Data Scientist | Charles Schwab - Stumpy | [link](https://https://www.linkedin.com/in/seanmylaw/) | no | #na |
+| Selma Souihel | P16 Project Head | INRIA - P16 Project | [link](https://https://www.linkedin.com/in/selma-souihel-phd-b33a151a5/) | no | #na |
+| Sevvandi Kandanaarachchi | Senior Research Scientist Kandanaarachchi | CSIRO | [link](https://https://sevvandi.netlify.app/) | no | #na |
+| Shu Fan | Senior Research Fellow | Monash University | [link](https://https://users.monash.edu.au/~shufan/) | no | #na |
+| Simon Müller | CEO, Co-Founder | Data Zoo GmbH | [link](https://https://www.linkedin.com/in/simon-m%C3%BCller/) | no | #na |
+| Simon Phipps | Standards & Policy Director | Open Source Initiative (OSI) | [link](https://https://www.linkedin.com/in/webmink/) | no | #na |
+| Sławek Smyl | Distinguished Data Scientist | Walmart | [link](https://https://www.linkedin.com/in/s%C5%82awek-smyl-b40b325/) | no | #na |
+| Soledad Galli | Data scientist | Train In Data - Feature-engine | [link](https://https://www.linkedin.com/in/soledad-galli/) | yes | pending |
+| Solene Lancrenon | AI Engineer | Helsing | [link](https://https://www.linkedin.com/in/solene-lancrenon/) | no | pending |
+| Sophie Viger | Managing Director | École 42 | [link](https://https://www.linkedin.com/in/sophie-viger-bbb5388/) | no | #na |
+| Spyros Makridakis | Professor | University of Nicosia - INSEAD | [link](https://https://www.linkedin.com/in/spyros-makridakis-b2ba5a52/) | no | #na |
+| Stefano Maffulli | Executive Director | Open Source Initiative (OSI) | [link](https://https://www.linkedin.com/in/maffulli/) | no | #na |
+| Syed Afroz | Kaggle Grandmaster | Freelance | [link](https://https://www.linkedin.com/in/syed-afroz-70939914/) | no | #na |
+| Sylvain Mousset | Chief Of Innovation | ANSSI | [link](https://https://www.linkedin.com/in/sylvain-mousset/) | no | #na |
+| Thierry Carrez | Open source strategist, General Manager | OpenInfra Foundation | [link](https://https://www.linkedin.com/in/thierry-carrez-652662a/) | no | #na |
+| Thierry Moudiki | Senior Data scientist | techtonique.net | [link](https://https://www.linkedin.com/in/thierry-moudiki/) | yes | interested |
+| Thomas P | VP of Engineering | Agicap | [link](https://https://www.linkedin.com/in/thomas-p-0664769/) | no | #na |
+| Tim Januschowski | Director of Engineering | Databricks | [link](https://https://www.linkedin.com/in/tim-januschowski/) | no | #na |
+| Tyler Blume | Data Scientist Manager | Newell Brands | [link](https://https://www.linkedin.com/in/tyler-blume/) | no | #na |
+| Valérian de Thézan de Gaussan | Data Architect | Valérian Engineering | [link](https://https://www.linkedin.com/in/valerian-de-thezan-de-gaussan/) | yes | participating |
+| Van Ravoajanahary | Transvers Project Manager | Crédit Agricole CIB | [link](https://https://www.linkedin.com/in/van-ravoajanahary-557ab133/) | no | #na |
+| Wojtek Kuberski | Co-Founder & CTO | NannyML | [link](https://https://www.linkedin.com/in/wojtek-kuberski/) | no | #na |
+| Yann Allioux | AI - Project Lead | EDF R&D | [link](https://https://www.linkedin.com/in/yannallioux/) | no | #na |
+| Yann Lechelle | CEO | :probabl. | [link](https://https://www.linkedin.com/in/ylechelle/) | yes | interested |
+| Ying Fry | Business Manager | International Institute of Forecasters | [link](https://https://www.linkedin.com/in/ying-fry-a34738/) | no | #na |
 
 
 > 🔥 IF YOU FIND YOURSELF HERE AND WANT YOU REMOVED : Contact me @ think@injen.io and I'll remove you from the list immediately.
