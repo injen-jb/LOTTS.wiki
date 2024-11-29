@@ -27,9 +27,9 @@ We favor lightweight, specialized, libraries.
 Large libraries should be available as a collection of small libraries
 
 ``` cmd
-pip install superTS.SARIMAX
-pip install superTS.CNN
-pip install superTS.RNN
+pip install superTS[SARIMAX]
+pip install superTS[CNN]
+pip install superTS[RNN]
 ```
 
 > This approach, already used by `nixlaverse` with the breakdown of models into more manageable libraries (`statsforecast`, `mlforecast`, `HierarchicalForecast` and `nixtlats`) is a good practice.
